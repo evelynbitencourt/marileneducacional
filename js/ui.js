@@ -155,10 +155,6 @@ async function falaTutor(html, prev, g, ms = 700, extra = '') {
   if (!await digita('tut', ms, g)) return null;
   return balaoEnt('tut', html, prev, extra);
 }
-function fontes(fs) {
-  fs = (fs || []).filter(f => caso.referencias[f]);
-  return fs.length ? `<div class="src">Base: ${fs.map(f => `<a href="${esc(caso.referencias[f].url)}" target="_blank" rel="noopener">${esc(caso.referencias[f].titulo)}</a>`).join(' · ')}</div>` : '';
-}
 
 // ---------- respostas rápidas ----------
 function definirResp(r) { C.resp = r; recolhido = false; respostas(); }
@@ -257,7 +253,7 @@ async function devolutiva(f, decisao, g, elEu) {
   const html = `<div class="dv">
     <div class="cita"><b>Você</b><span>${esc(decisao.texto)}</span></div>
     <div class="tom">${icoTom(f.tom)}${esc(TOM[f.tom] || '')}</div>
-    <h5>${esc(f.titulo)}</h5><p>${esc(f.texto)}</p>${extras}${fontes(f.fontes)}</div>`;
+    <h5>${esc(f.titulo)}</h5><p>${esc(f.texto)}</p>${extras}</div>`;
   const bal = await falaTutor(html, `${TOM[f.tom]}: ${f.titulo}`, g, 900, `dvb t-${esc(f.tom)}`);
   if (!bal) return false;
   const id = `dv-${++nDev}`; bal.id = id;
@@ -282,8 +278,7 @@ async function fim(g) {
     <p class="k">O que levar deste caminho</p>
     <ul>${s.aprendizados.map(a => `<li>${esc(a)}</li>`).join('')}</ul>
     <details><summary>Suas decisões (${s.decisoes.length})</summary>${s.decisoes.map(d => `<div class="dec"><i style="background:var(--${({ adequada: 'ok', parcial: 'meio', rever: 'rev' })[d.tom] || 'neu'})"></i><span>${esc(d.rotulo)}<br><small style="color:var(--tx2)">${esc(d.titulo)}</small></span></div>`).join('')}</details>
-    <details><summary>Referências da formação (${s.referencias.length})</summary>${fontes(s.referencias.map(x => x.id))}</details>
-  </div>`;
+    </div>`;
   if (!await falaTutor(html, `Síntese: ${s.titulo}`, g, 1000, 'dvb t-neutra')) return;
   if (!await falaTutor(`<span class="txt">Cada escolha muda o rumo do caso. Quer tentar outro caminho?</span>`, 'Quer tentar outro caminho?', g, 500)) return;
   const ops = [];
