@@ -1,15 +1,13 @@
 # Simulador de casos · Saúde mental na APS
 
-Protótipo de jogo de simulação clínica para a trilha de formação do PROAPS. A interface imita um app de mensagens com duas conversas:
+Protótipo de jogo de simulação clínica para a trilha de formação do PROAPS. A interface imita um app de mensagens: o atendimento acontece numa conversa só, como um grupo com a **paciente simulada** (Marilene), o **Tutor digital** e você.
 
-- **Paciente simulada** (Marilene): é onde o atendimento acontece. As alternativas aparecem como respostas rápidas no lugar do teclado.
-- **Tutor digital**: dá as boas-vindas e pede a categoria profissional. Depois manda a devolutiva de cada escolha, citando a decisão tomada, e no fim envia a síntese do caso.
+- O Tutor dá as boas-vindas e pede a categoria profissional.
+- Você conduz o atendimento escolhendo as respostas rápidas, que ficam no lugar do teclado. Falas viram balão verde; ações (aplicar escala, encaminhar) aparecem marcadas como "Ação".
+- Depois de cada escolha, o Tutor responde **na própria conversa**, citando a sua mensagem, com a cor da devolutiva (✓ adequado, ! dá para avançar, ↺ vale rever). A sua mensagem também ganha essa reação; tocar nela leva até o comentário.
+- No fim, o Tutor manda a síntese e oferece refazer, trocar de categoria ou continuar o caso como enfermeira.
 
-Quando o Tutor responde a uma escolha, três coisas acontecem na conversa com a paciente:
-
-- a mensagem enviada ganha uma reação colorida (✓ adequado, ! dá para avançar, ↺ vale rever);
-- aparece um aviso do Tutor com o resumo da devolutiva e o botão **Ler**, que abre a devolutiva completa em destaque;
-- o contador de não lidas do Tutor digital sobe.
+No celular, a tela segue o padrão do app de mensagens no telefone: abre direto na conversa, com seta para a lista de conversas, menu ⋮ (dados do caso, reiniciar, trocar de categoria, tema, sobre), campo de mensagem arredondado com botão verde e barra de navegação na lista. O botão **Ver conversa** recolhe as respostas para ler o histórico; tocar no campo de mensagem as traz de volta.
 
 > Situações fictícias. O conteúdo clínico está em **rascunho para validação** da equipe clínica. Não usar como apoio à decisão em atendimentos reais.
 
