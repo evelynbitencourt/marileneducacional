@@ -228,7 +228,7 @@ async function rodar(r, g) {
   if (r.final) return fim(g);
   definirResp({
     titulo: r.pergunta.texto, tipo: r.pergunta.tipo,
-    opcoes: r.pergunta.opcoes.map(o => ({ id: rev ? `${o.id} → ${o.proximo}${o.status ? ' · ' + o.status : ''}` : '', rotulo: o.rotulo.replace(/^[“"]|[”"]$/g, ''), fala: /^[“"]/.test(o.rotulo), acao: () => escolher(o) }))
+    opcoes: r.pergunta.opcoes.map(o => ({ id: rev ? `${o.id} → ${Array.isArray(o.proximo) ? o.proximo.map(d => d.no).join(' / ') : o.proximo}${o.status ? ' · ' + o.status : ''}` : '', rotulo: o.rotulo.replace(/^[“"]|[”"]$/g, ''), fala: /^[“"]/.test(o.rotulo), acao: () => escolher(o) }))
   });
 }
 
@@ -342,7 +342,7 @@ function dados() {
   let h = '';
   if (aba === 'ficha') h = S?.ficha.length ? S.ficha.map(k => { const f = caso.ficha[k]; return `<div class="fi"><b>${esc(f.rotulo)}</b>${esc(f.texto)}${f.status ? `<div class="pv">${esc(f.nota || STATUS[f.status])}</div>` : ''}</div>`; }).join('') : `<p class="vz">O que você descobrir na conversa aparece aqui.</p>`;
   else if (aba === 'decisoes') h = S?.hist.length ? S.hist.map(d => `<div class="fi"><b>Etapa ${d.etapa} · ${esc(TOM[d.tom])}</b>${esc(d.rotulo)}<div style="color:var(--tx2);font-size:13px">${esc(d.titulo)}</div></div>`).join('') : `<p class="vz">Suas escolhas aparecem aqui.</p>`;
-  else h = Object.keys(caso.referencias).map(f => `<div class="fi"><a href="${esc(caso.referencias[f].url)}" target="_blank" rel="noopener">${esc(caso.referencias[f].titulo)}</a></div>`).join('');
+  else h = Object.values(caso.referencias).map(r => `<div class="fi">${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.titulo)}</a>` : esc(r.titulo)}</div>`).join('');
   $('dConteudo').innerHTML = h;
   if (rev) {
     const v = validarCaso(caso);

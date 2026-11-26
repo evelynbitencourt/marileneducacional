@@ -15,6 +15,15 @@ Use junto com o briefing do jogo (`attachment.txt`). Este pacote traz o **conte�
 | Referência de estratificação | **Linha de cuidado SM na APS**: dois eixos (PHQ-9 + C-SSRS no Eixo 1; fatores sociais no Eixo 2, que podem elevar a faixa) |
 | Devolutivas e risco | **Rascunho baseado nas fontes + ramo de risco de suicídio com placeholders** para os especialistas preencherem |
 
+## Regras do cuidado no jogo (definição da coordenação, nov. 2026)
+
+- O caso se passa em **Recife**.
+- **Todas as categorias** (ACS, técnica de enfermagem, enfermeira, médica) aplicam **PHQ-9** e **Columbia** (risco de suicídio) e fazem o **acolhimento único**.
+- Quem **precisar ou pedir mais de um acolhimento** é encaminhado pelo profissional ao **serviço de teleatendimento de saúde mental**, com encaminhamento combinado e a equipe mantendo o acompanhamento.
+- A médica também começa pelo acolhimento e, depois do encaminhamento, avalia a indicação de medicação.
+- Casos graves ou com risco alto seguem para a rede especializada e o fluxo de urgência.
+- A matriz de competências STS2 está **desatualizada** nesse ponto e deixou de ser citada. As divergências sobre ACS e técnica listadas abaixo foram resolvidas por esta definição.
+
 ## O que está pronto
 
 - `casos/marilene.json` — 35 nós, 9 desfechos, 4 perfis, ficha do paciente, 12 referências com links. Validado: todos os `proximo`, `revela` e `fontes` apontam para algo que existe.

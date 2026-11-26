@@ -2,10 +2,11 @@
 
 Protótipo de jogo de simulação clínica para a trilha de formação do PROAPS. A interface imita um app de mensagens: o atendimento acontece numa conversa só, como um grupo com a **paciente simulada** (Marilene), o **Tutor digital** e você.
 
-- O Tutor dá as boas-vindas e pede a categoria profissional.
+- O Tutor dá as boas-vindas e pede a categoria profissional. O caso se passa em Recife.
+- Em todas as categorias você escuta, aplica PHQ-9 e Columbia, estratifica e conduz o acolhimento único. Quem precisa de mais de um acolhimento é encaminhado ao teleatendimento de saúde mental.
 - Você conduz o atendimento escolhendo as respostas rápidas, que ficam no lugar do teclado. Falas viram balão verde; ações (aplicar escala, encaminhar) aparecem marcadas como "Ação".
 - Depois de cada escolha, o Tutor responde **na própria conversa**, citando a sua mensagem, com a cor da devolutiva (✓ adequado, ! dá para avançar, ↺ vale rever). A sua mensagem também ganha essa reação; tocar nela leva até o comentário.
-- No fim, o Tutor manda a síntese e oferece refazer, trocar de categoria ou continuar o caso como enfermeira.
+- No fim, o Tutor manda a síntese e oferece refazer ou trocar de categoria.
 
 No celular, a tela segue o padrão do app de mensagens no telefone: abre direto na conversa, com seta para a lista de conversas, menu ⋮ (dados do caso, reiniciar, trocar de categoria, tema, sobre), campo de mensagem arredondado com botão verde e barra de navegação na lista. O botão **Ver conversa** recolhe as respostas para ler o histórico; tocar no campo de mensagem as traz de volta.
 

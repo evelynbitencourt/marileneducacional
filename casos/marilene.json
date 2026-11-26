@@ -1,10 +1,10 @@
 {
   "id": "marilene",
-  "versao": "0.1.0",
+  "versao": "0.2.0",
   "status": "rascunho",
   "aviso_status": "Conteúdo em rascunho para validação da equipe clínica. Não usar como apoio à decisão em atendimentos reais.",
   "titulo": "Caso Marilene",
-  "resumo": "Marilene, 50 anos, cuidadora do pai acamado, chega à Unidade de Saúde da Família. Cansaço, sono ruim, pouco apetite e desânimo.",
+  "resumo": "Marilene, 50 anos, cuidadora do pai acamado, vive em Recife. Cansaço, sono ruim, pouco apetite e desânimo.",
   "duracao_estimada": "10 a 15 minutos",
   "etapas": [
     "Chegada",
@@ -16,96 +16,123 @@
   "paciente": {
     "nome": "Marilene",
     "idade": 50,
-    "descricao_curta": "Cuidadora principal do pai, mora com o filho de 15 anos",
-    "avatar": { "pele": "#B07A57", "cabelo": "#3B2A22", "roupa": "#6E7FCF" }
+    "descricao_curta": "Cuidadora principal do pai, mora com o filho de 15 anos em Recife",
+    "avatar": {
+      "pele": "#B07A57",
+      "cabelo": "#3B2A22",
+      "roupa": "#6E7FCF"
+    }
   },
   "perfis": [
     {
       "id": "enfermeira",
       "rotulo": "Enfermeira(o)",
-      "descricao": "Conduz o acolhimento, aplica PHQ-9 e escala de risco de suicídio, estratifica e define a conduta.",
-      "inicio": "enf_inicio"
+      "descricao": "Atende Marilene na sala de acolhimento da unidade.",
+      "inicio": "ini_enf"
     },
     {
       "id": "acs",
       "rotulo": "Agente comunitária(o) de saúde",
-      "descricao": "Identifica sinais de sofrimento no território e na visita domiciliar e leva o caso à enfermagem.",
-      "inicio": "acs_inicio"
+      "descricao": "Encontra Marilene numa visita domiciliar.",
+      "inicio": "ini_acs"
     },
     {
       "id": "tecnico",
       "rotulo": "Técnica(o) de enfermagem",
-      "descricao": "Faz a primeira escuta na demanda espontânea da unidade e referencia ao enfermeiro.",
-      "inicio": "tec_inicio"
+      "descricao": "Percebe Marilene abatida na farmácia da unidade.",
+      "inicio": "ini_tec"
     },
     {
       "id": "medica",
       "rotulo": "Médica(o)",
-      "descricao": "Faz a avaliação clínica de casos de risco, maneja psicofármacos e é retaguarda da enfermagem.",
-      "inicio": "med_inicio"
+      "descricao": "Recebe Marilene no consultório e também avalia a indicação de medicação.",
+      "inicio": "ini_med"
     }
   ],
   "ficha": {
     "contexto": {
       "rotulo": "Contexto de vida",
-      "texto": "50 anos. Cuidadora principal do pai, de 70 anos, acamado após um AVC grave. Mora com o filho de 15 anos. Foi demitida do hospital onde trabalhava e complementa a renda com encomendas de bolos.",
-      "fontes": ["caso_marilene"]
+      "texto": "50 anos, mora em Recife. Cuidadora principal do pai, de 70 anos, acamado após um AVC grave. Mora com o filho de 15 anos. Foi demitida do hospital onde trabalhava e complementa a renda com encomendas de bolos.",
+      "fontes": [
+        "caso_marilene"
+      ]
     },
     "queixa": {
       "rotulo": "Queixa",
       "texto": "Tristeza, cansaço, pouco apetite, dificuldade para dormir e pouca vontade de fazer as coisas.",
-      "fontes": ["caso_marilene", "dramatizacao"]
+      "fontes": [
+        "caso_marilene",
+        "dramatizacao"
+      ]
     },
     "linha_tempo": {
       "rotulo": "Linha do tempo",
       "texto": "35 anos: divórcio, período muito difícil (perdeu peso, não dormia). 45 anos: perdeu o emprego no hospital, sentiu-se triste e envergonhada. 50 anos: cuida do pai acamado e se sente sobrecarregada.",
-      "fontes": ["dramatizacao"]
+      "fontes": [
+        "dramatizacao"
+      ]
     },
     "rede": {
       "rotulo": "Rede de apoio",
       "texto": "Pessoas mais próximas: o pai, o filho e a amiga Maria, ex-colega do hospital. Conversar com a amiga e ir à igreja às vezes ajuda.",
-      "fontes": ["caso_marilene", "dramatizacao"]
+      "fontes": [
+        "caso_marilene",
+        "dramatizacao"
+      ]
     },
     "interpessoal": {
       "rotulo": "Área-problema",
       "texto": "Transição de papéis (de filha para cuidadora), insegurança com o futuro financeiro e sobrecarga do cuidado. Medo de não dar conta de tudo.",
-      "fontes": ["caso_marilene", "dramatizacao"]
+      "fontes": [
+        "caso_marilene",
+        "dramatizacao"
+      ]
     },
     "phq9": {
       "rotulo": "PHQ-9",
       "texto": "17 pontos: faixa 10–19 (moderada), na dimensão depressiva.",
-      "fontes": ["caso_marilene", "linha_cuidado"]
+      "fontes": [
+        "caso_marilene",
+        "linha_cuidado"
+      ]
     },
     "humor": {
       "rotulo": "Escala de humor",
       "texto": "6 de 10.",
-      "fontes": ["exercicios_marilene", "dramatizacao"]
+      "fontes": [
+        "exercicios_marilene",
+        "dramatizacao"
+      ]
     },
     "risco": {
-      "rotulo": "Escala de risco de suicídio",
+      "rotulo": "Columbia (risco de suicídio)",
       "texto": "Risco não identificado.",
       "status": "provisorio",
       "nota": "O caso original não registra este resultado. Valor provisório, a confirmar pela equipe clínica.",
       "fontes": []
     },
     "phq9_final": {
-      "rotulo": "Ao fim do ciclo",
+      "rotulo": "Ao fim dos acolhimentos",
       "texto": "PHQ-9 de 17 para 8. Escala de humor de 6 para 8.",
-      "fontes": ["caso_marilene"]
+      "fontes": [
+        "caso_marilene"
+      ]
     }
   },
   "nos": {
-
-    "enf_inicio": {
+    "ini_enf": {
       "etapa": 1,
-      "cenario": "Unidade de Saúde da Família · sala de acolhimento",
+      "cenario": "Recife · Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Marilene, 50 anos, veio à unidade buscar fraldas e medicamentos para o pai, como faz com frequência. A técnica de enfermagem notou que ela parecia abatida e a referenciou para você.", "quando": { "veio_de_acs": false, "veio_de_tecnico": false } },
-        { "texto": "Marilene chega para conversar com você. A agente comunitária contou o que observou na visita: cansaço, sono ruim e muita sobrecarga com o cuidado do pai.", "quando": { "veio_de_acs": true } },
-        { "texto": "Marilene chega à sua sala. A técnica de enfermagem contou o que percebeu na farmácia: ela parecia abatida e disse que tem andado muito cansada.", "quando": { "veio_de_tecnico": true } }
+        {
+          "texto": "Marilene, 50 anos, veio à unidade buscar fraldas e medicamentos para o pai, como faz com frequência. Hoje ela parece abatida, e você a convida para conversar numa sala reservada."
+        }
       ],
       "falas": [
-        { "quem": "paciente", "texto": "Me pediram pra passar aqui com você." }
+        {
+          "quem": "paciente",
+          "texto": "Pode ser… mas não posso demorar muito."
+        }
       ],
       "pergunta": "Como você começa a conversa?",
       "tipo_interacao": "Escolher uma pergunta",
@@ -114,66 +141,390 @@
           "id": "abrir_escuta",
           "rotulo": "“Que bom que você veio. Pode se sentar. O que tem sido mais difícil para você nos últimos dias?”",
           "respostas": [
-            { "quem": "paciente", "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem. Tenho sentido pouca vontade de fazer as coisas." }
+            {
+              "quem": "paciente",
+              "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem. Tenho sentido pouca vontade de fazer as coisas."
+            }
           ],
-          "revela": ["queixa"],
+          "revela": [
+            "queixa"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Você abriu espaço para a queixa",
               "texto": "Uma pergunta aberta e acolhedora segue o roteiro de abertura do acolhimento: criar vínculo e deixar a pessoa contar, com as próprias palavras, o que está acontecendo. Marilene trouxe sozinha os sinais que o PHQ-9 vai graduar depois: cansaço, sono, apetite e desânimo.",
               "considerar": "Faz parte da abertura combinar o formato do encontro (começo, meio e fim) e checar se ela pode falar com tranquilidade.",
-              "fontes": ["roteiro_sessao_unica", "aip1_depressao"]
+              "fontes": [
+                "roteiro_sessao_unica",
+                "aip1_depressao"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "abrir_escala",
           "rotulo": "“Vou te fazer algumas perguntas de um questionário sobre como você tem se sentido nas últimas duas semanas.”",
           "respostas": [
-            { "quem": "paciente", "texto": "Tá… pode perguntar." },
-            { "quem": "narrador", "texto": "Você aplica o PHQ-9 e a escala de humor. Marilene responde às perguntas de forma curta." }
+            {
+              "quem": "paciente",
+              "texto": "Tá… pode perguntar."
+            },
+            {
+              "quem": "narrador",
+              "texto": "Você aplica o PHQ-9 e a escala de humor. Marilene responde às perguntas de forma curta."
+            }
           ],
-          "revela": ["phq9", "humor"],
-          "set": { "abriu_com_escala": true },
+          "revela": [
+            "phq9",
+            "humor"
+          ],
+          "set": {
+            "abriu_com_escala": true
+          },
           "feedbacks": [
             {
               "tom": "parcial",
               "titulo": "O instrumento veio antes da escuta",
               "texto": "O PHQ-9 faz parte do rastreio, mas o roteiro de acolhimento prevê primeiro a acolhida e a escuta da queixa. Começar pelo questionário pode deixar o encontro mecânico. Na formação de Santos, a orientação foi não transformar a escala em um questionário mecânico e dar espaço para a pessoa falar.",
               "alternativa": "Abrir com uma pergunta aberta e aplicar o PHQ-9 depois de entender o motivo da procura e o contexto de vida.",
-              "fontes": ["roteiro_sessao_unica", "sintese_sts2"]
+              "fontes": [
+                "roteiro_sessao_unica",
+                "sintese_sts2"
+              ]
             }
           ],
-          "proximo": "enf_escala_primeiro"
+          "proximo": "escala_primeiro"
         },
         {
           "id": "abrir_conselho",
           "rotulo": "“Olha, você precisa descansar mais e pensar um pouco em você também.”",
           "respostas": [
-            { "quem": "paciente", "texto": "É, eu sei… mas não tem como. Bom, deixa eu ir." }
+            {
+              "quem": "paciente",
+              "texto": "É, eu sei… mas não tem como. Bom, deixa eu ir."
+            }
           ],
-          "set": { "aconselhou": true },
+          "set": {
+            "aconselhou": true
+          },
           "feedbacks": [
             {
               "tom": "rever",
               "titulo": "O conselho chegou antes da escuta",
               "texto": "Aconselhar antes de entender o que está acontecendo costuma encerrar a conversa. O aconselhamento excessivo aparece como ponto recorrente nas formações. O roteiro orienta perguntas abertas e reformulações empáticas, e deixa a construção de ações para o final, junto com a pessoa.",
               "alternativa": "Perguntar o que tem sido mais difícil nos últimos dias e escutar antes de propor qualquer coisa.",
-              "fontes": ["roteiro_sessao_unica", "sintese_sts2"]
+              "fontes": [
+                "roteiro_sessao_unica",
+                "sintese_sts2"
+              ]
             }
           ],
-          "proximo": "enf_saida"
+          "proximo": "saida"
         }
       ]
     },
-
-    "enf_saida": {
+    "ini_acs": {
+      "etapa": 1,
+      "cenario": "Recife · visita domiciliar",
+      "narracao": [
+        {
+          "texto": "Você é a agente comunitária da área e acompanha a família. O pai de Marilene, de 70 anos, está acamado após um AVC grave. Marilene, 50 anos, é a principal cuidadora e mora também com o filho de 15 anos."
+        },
+        {
+          "texto": "Marilene abre a porta. Parece cansada."
+        }
+      ],
+      "revela_ao_entrar": [
+        "contexto"
+      ],
+      "pergunta": "Como você conduz o início da visita?",
+      "tipo_interacao": "Escolher uma pergunta",
+      "opcoes": [
+        {
+          "id": "perguntar_ela",
+          "rotulo": "“E a senhora, como tem andado? Cuidar do seu pai deve exigir muito.”",
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem. Tenho sentido pouca vontade de fazer as coisas."
+            }
+          ],
+          "revela": [
+            "queixa"
+          ],
+          "feedbacks": [
+            {
+              "tom": "adequada",
+              "titulo": "Você olhou também para quem cuida",
+              "texto": "A visita domiciliar é um lugar onde o sofrimento costuma aparecer. Perguntar pela cuidadora, e não só pelo paciente acamado, trouxe sinais que talvez nunca chegassem nomeados à unidade.",
+              "fontes": [
+                "sintese_sts2"
+              ]
+            }
+          ],
+          "proximo": "escuta"
+        },
+        {
+          "id": "so_pai",
+          "rotulo": "Tratar só do pai: medicação, fraldas e cuidados",
+          "requer": {
+            "focou_pai": false
+          },
+          "set": {
+            "focou_pai": true
+          },
+          "respostas": [
+            {
+              "quem": "narrador",
+              "texto": "Marilene responde às perguntas sobre o pai. A visita caminha para o fim."
+            }
+          ],
+          "feedbacks": [
+            {
+              "tom": "parcial",
+              "titulo": "A cuidadora ficou invisível",
+              "texto": "O sofrimento muitas vezes chega disfarçado de queixa do dia a dia ou de idas frequentes à unidade, como as de Marilene para buscar fraldas e medicamentos. Reconhecer esses sinais no território é parte do papel da ACS.",
+              "alternativa": "Perguntar também como ela tem andado.",
+              "fontes": [
+                "caso_marilene"
+              ]
+            }
+          ],
+          "proximo": "ini_acs"
+        },
+        {
+          "id": "phq_acs",
+          "rotulo": "Aplicar o PHQ-9 com ela agora",
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "Tá… pode perguntar."
+            },
+            {
+              "quem": "narrador",
+              "texto": "Você aplica o PHQ-9 e a escala de humor. Marilene responde às perguntas de forma curta."
+            }
+          ],
+          "revela": [
+            "phq9",
+            "humor"
+          ],
+          "set": {
+            "abriu_com_escala": true
+          },
+          "feedbacks": [
+            {
+              "tom": "parcial",
+              "titulo": "O instrumento veio antes da escuta",
+              "texto": "Aplicar o PHQ-9 está dentro do que a ACS faz. Mas começar pelo questionário, antes de entender o que está acontecendo, pode deixar o encontro mecânico. Na formação, a orientação é dar espaço para a pessoa falar.",
+              "alternativa": "Perguntar primeiro como ela tem andado e aplicar o PHQ-9 depois da escuta.",
+              "fontes": [
+                "roteiro_sessao_unica",
+                "sintese_sts2",
+                "definicao_equipe"
+              ]
+            }
+          ],
+          "proximo": "escala_primeiro"
+        }
+      ]
+    },
+    "ini_tec": {
+      "etapa": 1,
+      "cenario": "Recife · Unidade de Saúde da Família · farmácia",
+      "narracao": [
+        {
+          "texto": "Marilene, 50 anos, veio buscar fraldas e medicamentos para o pai, que está acamado. Ela vem com frequência."
+        },
+        {
+          "texto": "Hoje você percebe que ela parece abatida."
+        }
+      ],
+      "pergunta": "O que você faz?",
+      "tipo_interacao": "Escolher uma pergunta",
+      "opcoes": [
+        {
+          "id": "perguntar_reservado",
+          "rotulo": "Perguntar, com cuidado e num canto mais reservado, como ela tem andado",
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem."
+            }
+          ],
+          "revela": [
+            "queixa"
+          ],
+          "feedbacks": [
+            {
+              "tom": "adequada",
+              "titulo": "Primeira escuta no lugar certo",
+              "texto": "A técnica de enfermagem faz a primeira escuta na demanda espontânea (recepção, sala de vacina, farmácia) e identifica sinais de sofrimento no primeiro contato. Buscar um lugar reservado protege a conversa e abre espaço para o acolhimento.",
+              "fontes": [
+                "fluxo_sts2",
+                "roteiro_sessao_unica"
+              ]
+            }
+          ],
+          "proximo": "escuta"
+        },
+        {
+          "id": "entregar",
+          "rotulo": "Entregar os itens e seguir o atendimento",
+          "feedbacks": [
+            {
+              "tom": "rever",
+              "titulo": "O sinal passou",
+              "texto": "Idas frequentes à unidade e queixas do dia a dia são portas por onde o sofrimento costuma chegar sem nome. Reconhecer esse sinal é parte do cuidado de todas as categorias.",
+              "fontes": [
+                "aip1_depressao"
+              ]
+            }
+          ],
+          "proximo": "fim_tec_perdido"
+        },
+        {
+          "id": "aconselhar",
+          "rotulo": "“A senhora precisa se cuidar mais, viu?”",
+          "requer": {
+            "tec_aconselhou": false
+          },
+          "set": {
+            "tec_aconselhou": true
+          },
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "É, eu sei…"
+            }
+          ],
+          "feedbacks": [
+            {
+              "tom": "rever",
+              "titulo": "Conselho no lugar da pergunta",
+              "texto": "Aconselhar antes de perguntar fecha a conversa. A escuta acolhedora começa com uma pergunta aberta.",
+              "fontes": [
+                "roteiro_sessao_unica",
+                "sintese_sts2"
+              ]
+            }
+          ],
+          "proximo": "ini_tec"
+        }
+      ]
+    },
+    "ini_med": {
+      "etapa": 1,
+      "cenario": "Recife · Unidade de Saúde da Família · consultório",
+      "narracao": [
+        {
+          "texto": "Marilene, 50 anos, entra no consultório. Ela é cuidadora do pai, acamado após um AVC, e vem com frequência à unidade buscar fraldas e medicamentos para ele."
+        }
+      ],
+      "falas": [
+        {
+          "quem": "paciente",
+          "texto": "Doutora, eu ando muito cansada."
+        }
+      ],
+      "pergunta": "Como você começa a conversa?",
+      "tipo_interacao": "Escolher uma pergunta",
+      "opcoes": [
+        {
+          "id": "abrir_escuta",
+          "rotulo": "“Me conta um pouco: o que tem sido mais difícil para você nos últimos dias?”",
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem. Tenho sentido pouca vontade de fazer as coisas."
+            }
+          ],
+          "revela": [
+            "queixa"
+          ],
+          "feedbacks": [
+            {
+              "tom": "adequada",
+              "titulo": "Você abriu espaço para a queixa",
+              "texto": "Uma pergunta aberta deixa a pessoa contar, com as próprias palavras, o que está acontecendo. Marilene trouxe sinais que o PHQ-9 vai graduar depois: cansaço, sono, apetite e desânimo.",
+              "fontes": [
+                "roteiro_sessao_unica",
+                "aip1_depressao"
+              ]
+            }
+          ],
+          "proximo": "escuta"
+        },
+        {
+          "id": "remedio",
+          "rotulo": "“Posso te passar um remédio para ajudar a dormir.”",
+          "requer": {
+            "med_remedio": false
+          },
+          "set": {
+            "med_remedio": true
+          },
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "Remédio? Não sei… não queria depender de remédio."
+            }
+          ],
+          "feedbacks": [
+            {
+              "tom": "rever",
+              "titulo": "A prescrição veio antes da escuta",
+              "texto": "Na linha de cuidado, a medicação é de uso racional e complementar às abordagens psicossociais, e a decisão é construída com a pessoa. Antes de pensar em remédio, é preciso entender o que está acontecendo e avaliar risco.",
+              "alternativa": "Perguntar o que tem sido mais difícil e escutar antes de qualquer conduta.",
+              "fontes": [
+                "linha_cuidado",
+                "aip1_depressao"
+              ]
+            }
+          ],
+          "proximo": "ini_med"
+        },
+        {
+          "id": "abrir_escala",
+          "rotulo": "Aplicar logo o PHQ-9 e a escala de humor",
+          "respostas": [
+            {
+              "quem": "narrador",
+              "texto": "Você aplica o PHQ-9 e a escala de humor. Marilene responde às perguntas de forma curta."
+            }
+          ],
+          "revela": [
+            "phq9",
+            "humor"
+          ],
+          "set": {
+            "abriu_com_escala": true
+          },
+          "feedbacks": [
+            {
+              "tom": "parcial",
+              "titulo": "O instrumento veio antes da escuta",
+              "texto": "O PHQ-9 faz parte do rastreio, mas o roteiro de acolhimento prevê primeiro a acolhida e a escuta da queixa. Começar pelo questionário pode deixar o encontro mecânico.",
+              "alternativa": "Abrir com uma pergunta aberta e aplicar o PHQ-9 depois de entender o contexto.",
+              "fontes": [
+                "roteiro_sessao_unica",
+                "sintese_sts2"
+              ]
+            }
+          ],
+          "proximo": "escala_primeiro"
+        }
+      ]
+    },
+    "saida": {
       "etapa": 1,
       "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Marilene se levanta para ir embora." }
+        {
+          "texto": "Marilene se levanta para ir embora."
+        }
       ],
       "pergunta": "O que você faz?",
       "tipo_interacao": "Definir o próximo passo",
@@ -182,19 +533,29 @@
           "id": "retomar",
           "rotulo": "“Antes de você ir: me conta como você tem dormido e se alimentado?”",
           "respostas": [
-            { "quem": "paciente", "texto": "…Mal. Não durmo direito, não tenho me alimentado bem. Ando muito cansada, sem vontade de fazer as coisas." },
-            { "quem": "narrador", "texto": "Marilene volta a se sentar." }
+            {
+              "quem": "paciente",
+              "texto": "…Mal. Não durmo direito, não tenho me alimentado bem. Ando muito cansada, sem vontade de fazer as coisas."
+            },
+            {
+              "quem": "narrador",
+              "texto": "Marilene volta a se sentar."
+            }
           ],
-          "revela": ["queixa"],
+          "revela": [
+            "queixa"
+          ],
           "feedbacks": [
             {
               "tom": "parcial",
               "titulo": "Você recuperou a conversa",
               "texto": "Uma pergunta concreta e aberta trouxe Marilene de volta e revelou sinais importantes: sono, apetite, cansaço e desânimo. A escuta começou mais tarde do que poderia, mas o vínculo foi retomado.",
-              "fontes": ["roteiro_sessao_unica"]
+              "fontes": [
+                "roteiro_sessao_unica"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "deixar_ir",
@@ -203,21 +564,24 @@
             {
               "tom": "rever",
               "titulo": "A porta ficou aberta, mas o cuidado não começou",
-              "texto": "Marilene saiu sem que a equipe soubesse como ela está. Ela chegou referenciada pela técnica justamente porque havia sinais de sofrimento, que muitas vezes chegam disfarçados de queixa do dia a dia ou de retornos frequentes à unidade.",
+              "texto": "Marilene saiu sem que a equipe soubesse como ela está. Ela mostrava sinais de sofrimento, que muitas vezes chegam disfarçados de queixa do dia a dia ou de retornos frequentes à unidade.",
               "alternativa": "Retomar com uma pergunta aberta sobre sono, alimentação ou o que tem sido mais difícil.",
-              "fontes": ["matriz_sts2", "aip1_depressao"]
+              "fontes": [
+                "aip1_depressao"
+              ]
             }
           ],
           "proximo": "fim_perdido"
         }
       ]
     },
-
-    "enf_escala_primeiro": {
+    "escala_primeiro": {
       "etapa": 3,
       "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Resultado: PHQ-9 de 17 pontos. Escala de humor: 6 de 10." }
+        {
+          "texto": "Resultado: PHQ-9 de 17 pontos. Escala de humor: 6 de 10."
+        }
       ],
       "pergunta": "O resultado está na faixa moderada. E agora?",
       "tipo_interacao": "Definir o próximo passo",
@@ -226,127 +590,204 @@
           "id": "voltar_escuta",
           "rotulo": "Voltar à conversa para entender o contexto de vida antes de decidir",
           "respostas": [
-            { "quem": "paciente", "texto": "Tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem." }
+            {
+              "quem": "paciente",
+              "texto": "Tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem."
+            }
           ],
-          "revela": ["queixa"],
+          "revela": [
+            "queixa"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "O número abriu a conversa, não a encerrou",
               "texto": "O PHQ-9 é um recorte da dimensão depressiva, e o rastreio é uma etapa de coleta de dados antes de qualquer decisão sobre gravidade. Para estratificar, a linha de cuidado cruza a gravidade clínica com fatores sociais e de vida, que só aparecem na escuta.",
-              "fontes": ["linha_cuidado", "matriz_sts2"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "direto_estratificar",
           "rotulo": "Com 17 pontos, já dá para classificar e definir a conduta",
-          "set": { "pulou_escuta": true },
+          "set": {
+            "pulou_escuta": true
+          },
           "feedbacks": [
             {
               "tom": "parcial",
               "titulo": "Faltam dados para estratificar",
-              "texto": "A classificação final resulta de dois eixos: a gravidade clínica (PHQ-9 e risco de suicídio) define um nível de partida, e os fatores sociais podem elevá-lo. Até aqui você não avaliou o risco nem conhece a rede de apoio e o contexto de Marilene.",
-              "alternativa": "Escutar a história e a rede de apoio e aplicar a escala de risco antes de estratificar.",
-              "fontes": ["linha_cuidado"]
+              "texto": "A classificação final resulta de dois eixos: a gravidade clínica (PHQ-9 e Columbia) define um nível de partida, e os fatores sociais podem elevá-lo. Até aqui você não avaliou o risco nem conhece a rede de apoio e o contexto de Marilene.",
+              "alternativa": "Escutar a história e a rede de apoio e aplicar a Columbia antes de estratificar.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_estratificacao"
+          "proximo": "estratificacao"
         }
       ]
     },
-
-    "enf_escuta": {
+    "escuta": {
       "etapa": 2,
       "tipo": "hub",
-      "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Marilene se senta. O acolhimento dura em média 40 minutos." }
+        {
+          "texto": "Marilene se senta. O acolhimento único dura em média 40 minutos.",
+          "quando": {
+            "perfil_acs": false
+          }
+        },
+        {
+          "texto": "Vocês se sentam na sala. O acolhimento único dura em média 40 minutos.",
+          "quando": {
+            "perfil_acs": true
+          }
+        }
       ],
       "falas": [
-        { "quem": "paciente", "texto": "Meu pai teve um AVC e ficou acamado. Sou eu que cuido dele. E ainda tem meu filho, de 15 anos." }
+        {
+          "quem": "paciente",
+          "texto": "Meu pai teve um AVC e ficou acamado. Sou eu que cuido dele. E ainda tem meu filho, de 15 anos."
+        }
       ],
-      "revela_ao_entrar": ["contexto"],
+      "revela_ao_entrar": [
+        "contexto"
+      ],
       "pergunta": "O que você quer entender melhor antes de seguir?",
       "tipo_interacao": "Identificar o que ainda precisa ser investigado",
       "opcoes": [
         {
           "id": "linha_tempo",
           "rotulo": "“Vamos montar juntas uma linha do tempo. Que momentos da sua vida mexeram com a sua saúde emocional?”",
-          "requer": { "linha_tempo": false },
+          "requer": {
+            "linha_tempo": false
+          },
           "respostas": [
-            { "quem": "paciente", "texto": "Aos 35 anos me divorciei. Foi um período muito difícil, perdi peso e não dormia." },
-            { "quem": "paciente", "texto": "Aos 45 perdi meu emprego no hospital. Me senti triste e envergonhada." },
-            { "quem": "paciente", "texto": "Agora, aos 50, cuido do meu pai acamado e me sinto sobrecarregada." }
+            {
+              "quem": "paciente",
+              "texto": "Aos 35 anos me divorciei. Foi um período muito difícil, perdi peso e não dormia."
+            },
+            {
+              "quem": "paciente",
+              "texto": "Aos 45 perdi meu emprego no hospital. Me senti triste e envergonhada."
+            },
+            {
+              "quem": "paciente",
+              "texto": "Agora, aos 50, cuido do meu pai acamado e me sinto sobrecarregada."
+            }
           ],
-          "revela": ["linha_tempo"],
+          "revela": [
+            "linha_tempo"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "A linha do tempo ligou sintoma e história",
               "texto": "A linha do tempo é um recurso do primeiro acolhimento: ajuda a conectar o sintoma à situação de vida e mostra quando o sofrimento começou e o que contribuiu para ele. Marilene identificou três momentos de perda e mudança.",
-              "fontes": ["roteiros_categoria", "escala_supervisao"]
+              "fontes": [
+                "roteiros_categoria",
+                "escala_supervisao"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "circulo",
           "rotulo": "“Quem são as pessoas mais próximas de você hoje?”",
-          "requer": { "rede": false },
+          "requer": {
+            "rede": false
+          },
           "respostas": [
-            { "quem": "paciente", "texto": "As pessoas mais próximas de mim são meu pai, meu filho e minha amiga Maria." },
-            { "quem": "paciente", "texto": "Às vezes ajuda quando consigo conversar com minha amiga ou ir à igreja." }
+            {
+              "quem": "paciente",
+              "texto": "As pessoas mais próximas de mim são meu pai, meu filho e minha amiga Maria."
+            },
+            {
+              "quem": "paciente",
+              "texto": "Às vezes ajuda quando consigo conversar com minha amiga ou ir à igreja."
+            }
           ],
-          "revela": ["rede"],
+          "revela": [
+            "rede"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Você mapeou a rede de apoio",
               "texto": "O círculo de proximidade mostra quem está perto e quem está longe da pessoa. Também responde a um fator do Eixo 2 da estratificação: isolamento social ou ausência de rede de apoio. Marilene tem vínculos que podem sustentar o plano de cuidado.",
-              "fontes": ["roteiros_categoria", "linha_cuidado"]
+              "fontes": [
+                "roteiros_categoria",
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "interpessoal",
           "rotulo": "“Como tudo isso tem afetado você e a sua relação com as pessoas à sua volta?”",
-          "requer": { "interpessoal": false },
+          "requer": {
+            "interpessoal": false
+          },
           "respostas": [
-            { "quem": "paciente", "texto": "Me sinto insegura. Penso que, se algo acontecer com meu pai, não sei como vai ser financeiramente." },
-            { "quem": "paciente", "texto": "Tenho medo de não dar conta de tudo. É muita responsabilidade." }
+            {
+              "quem": "paciente",
+              "texto": "Me sinto insegura. Penso que, se algo acontecer com meu pai, não sei como vai ser financeiramente."
+            },
+            {
+              "quem": "paciente",
+              "texto": "Tenho medo de não dar conta de tudo. É muita responsabilidade."
+            }
           ],
-          "revela": ["interpessoal"],
+          "revela": [
+            "interpessoal"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Você chegou ao foco interpessoal",
               "texto": "O acolhimento interpessoal parte da ideia de que o sofrimento está ligado a mudanças e dificuldades nas relações. Ao perguntar pelo impacto nas relações, apareceu a área-problema: a passagem de filha para cuidadora, com insegurança sobre o futuro.",
-              "fontes": ["roteiro_sessao_unica", "caso_marilene"]
+              "fontes": [
+                "roteiro_sessao_unica",
+                "caso_marilene"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "normalizar",
           "rotulo": "“Isso é normal para quem cuida de alguém acamado. Com o tempo, melhora.”",
-          "requer": { "normalizou": false },
+          "requer": {
+            "normalizou": false
+          },
           "respostas": [
-            { "quem": "paciente", "texto": "…É, deve ser." }
+            {
+              "quem": "paciente",
+              "texto": "…É, deve ser."
+            }
           ],
-          "set": { "normalizou": true },
+          "set": {
+            "normalizou": true
+          },
           "feedbacks": [
             {
               "tom": "rever",
               "titulo": "Normalizar sem investigar fecha a conversa",
               "texto": "O acolhimento precisa diferenciar o sofrimento comum do cotidiano de quadros que pedem intervenção estruturada, e isso exige investigar. A psicoeducação valida a experiência e aponta caminhos de apoio; dizer que vai passar pode encerrar o assunto antes de você saber o que está acontecendo.",
               "alternativa": "Explorar a história, a rede de apoio ou o impacto nas relações antes de qualquer conclusão.",
-              "fontes": ["linha_cuidado", "roteiro_sessao_unica"]
+              "fontes": [
+                "linha_cuidado",
+                "roteiro_sessao_unica"
+              ]
             }
           ],
-          "proximo": "enf_escuta"
+          "proximo": "escuta"
         },
         {
           "id": "seguir_instrumentos",
@@ -354,47 +795,69 @@
           "encerra": true,
           "feedbacks": [
             {
-              "quando": { "linha_tempo": false, "rede": false, "interpessoal": false },
+              "quando": {
+                "linha_tempo": false,
+                "rede": false,
+                "interpessoal": false
+              },
               "tom": "parcial",
               "titulo": "Você seguiu com pouco contexto",
               "texto": "Você não explorou a história, a rede de apoio nem as relações de Marilene. Esses dados entram na estratificação (Eixo 2) e no plano de cuidado.",
               "alternativa": "Usar a linha do tempo ou o círculo de proximidade antes de aplicar os instrumentos.",
-              "fontes": ["linha_cuidado", "roteiros_categoria"]
+              "fontes": [
+                "linha_cuidado",
+                "roteiros_categoria"
+              ]
             },
             {
-              "quando": { "rede": false },
+              "quando": {
+                "rede": false
+              },
               "tom": "parcial",
               "titulo": "A rede de apoio ficou de fora",
               "texto": "Você já sabe bastante sobre a história de Marilene, mas não sobre quem pode apoiá-la. Isolamento social é um dos fatores que podem elevar a faixa de risco.",
-              "fontes": ["linha_cuidado"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             },
             {
               "tom": "adequada",
               "titulo": "Contexto em mãos",
               "texto": "Com a escuta feita, os instrumentos vão graduar algo que você já começou a entender.",
-              "fontes": ["linha_cuidado"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_instrumentos"
+          "proximo": "instrumentos"
         }
       ]
     },
-
-    "enf_instrumentos": {
+    "instrumentos": {
       "etapa": 3,
       "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Hora de completar a avaliação." }
+        {
+          "texto": "Hora de completar a avaliação. Todas as categorias aplicam o PHQ-9 e a Columbia."
+        }
       ],
       "info": [
         {
           "titulo": "Eixo 1 · Gravidade clínica",
           "itens": [
-            { "texto": "PHQ-9 por faixa: 0–4, 5–9, 10–19, 20–27 (dimensão depressiva)." },
-            { "texto": "Risco de suicídio, graduado em baixo, moderado, alto ou iminente (C-SSRS)." },
-            { "texto": "Instrumento complementar quando o sofrimento não é predominantemente depressivo (ex.: GAD-7)." }
+            {
+              "texto": "PHQ-9 por faixa: 0–4, 5–9, 10–19, 20–27 (dimensão depressiva)."
+            },
+            {
+              "texto": "Risco de suicídio pela Columbia (C-SSRS), graduado em baixo, moderado, alto ou iminente."
+            },
+            {
+              "texto": "Instrumento complementar quando o sofrimento não é predominantemente depressivo (ex.: GAD-7)."
+            }
           ],
-          "fontes": ["linha_cuidado"]
+          "fontes": [
+            "linha_cuidado"
+          ]
         }
       ],
       "pergunta": "Que avaliação estruturada você faz agora?",
@@ -402,146 +865,224 @@
       "opcoes": [
         {
           "id": "phq_humor_risco",
-          "rotulo": "Aplicar PHQ-9, escala de humor e escala de risco de suicídio",
-          "requer": { "phq9": false },
+          "rotulo": "Aplicar PHQ-9, escala de humor e Columbia (risco de suicídio)",
+          "requer": {
+            "phq9": false
+          },
           "respostas": [
-            { "quem": "narrador", "texto": "PHQ-9: 17 pontos. Escala de humor: 6 de 10. Escala de risco de suicídio: risco não identificado (resultado provisório)." },
-            { "quem": "paciente", "texto": "Meu humor eu diria que é 6 de 10… não estou bem, mas não é o pior." }
+            {
+              "quem": "narrador",
+              "texto": "PHQ-9: 17 pontos. Escala de humor: 6 de 10. Columbia (risco de suicídio): risco não identificado (resultado provisório)."
+            },
+            {
+              "quem": "paciente",
+              "texto": "Meu humor eu diria que é 6 de 10… não estou bem, mas não é o pior."
+            }
           ],
-          "revela": ["phq9", "humor", "risco"],
+          "revela": [
+            "phq9",
+            "humor",
+            "risco"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Eixo 1 completo",
-              "texto": "PHQ-9 e risco de suicídio formam o Eixo 1 da estratificação. A escala de risco funciona como protocolo de segurança: um risco alto ou iminente eleva o caso automaticamente para grave, qualquer que seja o PHQ-9.",
-              "fontes": ["linha_cuidado", "escala_supervisao"]
+              "texto": "PHQ-9 e Columbia formam o Eixo 1 da estratificação. A Columbia funciona como protocolo de segurança: um risco alto ou iminente eleva o caso automaticamente para grave, qualquer que seja o PHQ-9.",
+              "fontes": [
+                "linha_cuidado",
+                "escala_supervisao",
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_resultados"
+          "proximo": "resultados"
         },
         {
           "id": "so_phq",
           "rotulo": "Aplicar só o PHQ-9 e a escala de humor",
-          "requer": { "phq9": false },
+          "requer": {
+            "phq9": false
+          },
           "respostas": [
-            { "quem": "narrador", "texto": "PHQ-9: 17 pontos. Escala de humor: 6 de 10." },
-            { "quem": "paciente", "texto": "Meu humor eu diria que é 6 de 10… não estou bem, mas não é o pior." }
+            {
+              "quem": "narrador",
+              "texto": "PHQ-9: 17 pontos. Escala de humor: 6 de 10."
+            },
+            {
+              "quem": "paciente",
+              "texto": "Meu humor eu diria que é 6 de 10… não estou bem, mas não é o pior."
+            }
           ],
-          "revela": ["phq9", "humor"],
-          "set": { "sem_risco": true },
+          "revela": [
+            "phq9",
+            "humor"
+          ],
+          "set": {
+            "sem_risco": true
+          },
           "feedbacks": [
             {
               "tom": "parcial",
               "titulo": "O risco ficou sem avaliação",
-              "texto": "Com PHQ-9 na faixa moderada, o guia de acolhimento orienta aplicar a escala de risco de suicídio sempre que a escuta ou o PHQ-9 acenderem o alerta. O risco faz parte do Eixo 1 e, se alto ou iminente, muda a conduta independentemente do escore.",
-              "alternativa": "Aplicar também a escala de risco de suicídio antes de estratificar.",
-              "fontes": ["aip1_depressao", "linha_cuidado", "fluxo_sts2"]
+              "texto": "Com PHQ-9 na faixa moderada, o guia de acolhimento orienta aplicar a Columbia sempre que a escuta ou o PHQ-9 acenderem o alerta. O risco faz parte do Eixo 1 e, se alto ou iminente, muda a conduta independentemente do escore.",
+              "alternativa": "Aplicar também a Columbia antes de estratificar.",
+              "fontes": [
+                "aip1_depressao",
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_resultados"
+          "proximo": "resultados"
         },
         {
           "id": "so_risco",
-          "rotulo": "Aplicar a escala de risco de suicídio (o PHQ-9 já foi aplicado)",
-          "requer": { "phq9": true, "risco": false },
+          "rotulo": "Aplicar a Columbia (risco de suicídio) (o PHQ-9 já foi aplicado)",
+          "requer": {
+            "phq9": true,
+            "risco": false
+          },
           "respostas": [
-            { "quem": "narrador", "texto": "Escala de risco de suicídio: risco não identificado (resultado provisório)." }
+            {
+              "quem": "narrador",
+              "texto": "Columbia (risco de suicídio): risco não identificado (resultado provisório)."
+            }
           ],
-          "revela": ["risco"],
+          "revela": [
+            "risco"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Eixo 1 completo",
-              "texto": "Com o PHQ-9 e a escala de risco, você tem os dois instrumentos do Eixo 1. A escala de risco funciona como protocolo de segurança.",
-              "fontes": ["linha_cuidado"]
+              "texto": "Com o PHQ-9 e a Columbia, você tem os dois instrumentos do Eixo 1. A Columbia funciona como protocolo de segurança.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_resultados"
+          "proximo": "resultados"
         },
         {
           "id": "gad",
           "rotulo": "Aplicar o GAD-7 para avaliar ansiedade",
-          "requer": { "phq9": false, "tentou_gad": false },
-          "set": { "tentou_gad": true },
+          "requer": {
+            "phq9": false,
+            "tentou_gad": false
+          },
+          "set": {
+            "tentou_gad": true
+          },
           "respostas": [
-            { "quem": "narrador", "texto": "Este caso não traz resultado de GAD-7. Escolha outra avaliação." }
+            {
+              "quem": "narrador",
+              "texto": "Este caso não traz resultado de GAD-7. Escolha outra avaliação."
+            }
           ],
           "feedbacks": [
             {
               "tom": "parcial",
               "titulo": "Instrumento complementar, não o primeiro",
               "texto": "O GAD-7 entra quando o sofrimento não é predominantemente depressivo. Os sinais que Marilene trouxe (tristeza, perda de interesse, sono e apetite alterados, cansaço) são os que o guia de acolhimento descreve para depressão. A ansiedade com o futuro aparece no caso e pode ser trabalhada, mas não substitui o Eixo 1.",
-              "fontes": ["linha_cuidado", "aip1_depressao"]
+              "fontes": [
+                "linha_cuidado",
+                "aip1_depressao"
+              ]
             }
           ],
-          "proximo": "enf_instrumentos"
+          "proximo": "instrumentos"
         },
         {
           "id": "sem_instrumento",
           "rotulo": "Não aplicar instrumentos: a conversa já deixou o quadro claro",
-          "requer": { "recusou_instrumento": false },
-          "set": { "recusou_instrumento": true },
+          "requer": {
+            "recusou_instrumento": false
+          },
+          "set": {
+            "recusou_instrumento": true
+          },
           "feedbacks": [
             {
               "tom": "rever",
               "titulo": "A estratificação precisa dos instrumentos",
-              "texto": "A impressão da conversa é importante, mas a linha de cuidado define a faixa de risco a partir do PHQ-9 e da escala de risco de suicídio, cruzados com os fatores sociais. Sem eles, não há como saber se o caso é leve, moderado ou grave, nem se há risco de vida.",
-              "alternativa": "Aplicar o PHQ-9 e a escala de risco de suicídio.",
-              "fontes": ["linha_cuidado"]
+              "texto": "A impressão da conversa é importante, mas a linha de cuidado define a faixa a partir do PHQ-9 e do risco de suicídio, cruzados com os fatores sociais. Sem eles, não há como saber se o caso é leve, moderado ou grave, nem se há risco de vida.",
+              "alternativa": "Aplicar o PHQ-9 e a Columbia.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_instrumentos"
+          "proximo": "instrumentos"
         }
       ]
     },
-
-    "enf_resultados": {
+    "resultados": {
       "etapa": 3,
       "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Você olha para os resultados." }
+        {
+          "texto": "Você olha para os resultados."
+        }
       ],
       "pergunta": "Como você interpreta o que tem em mãos?",
       "tipo_interacao": "Interpretar as informações",
       "opcoes": [
         {
           "id": "aplicar_risco_agora",
-          "rotulo": "Antes de interpretar, aplicar também a escala de risco de suicídio",
-          "requer": { "risco": false },
-          "set": { "sem_risco": false, "risco_tardio": true },
+          "rotulo": "Antes de interpretar, aplicar também a Columbia",
+          "requer": {
+            "risco": false
+          },
+          "set": {
+            "sem_risco": false,
+            "risco_tardio": true
+          },
           "respostas": [
-            { "quem": "narrador", "texto": "Escala de risco de suicídio: risco não identificado (resultado provisório)." }
+            {
+              "quem": "narrador",
+              "texto": "Columbia (risco de suicídio): risco não identificado (resultado provisório)."
+            }
           ],
-          "revela": ["risco"],
+          "revela": [
+            "risco"
+          ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Você completou o Eixo 1",
-              "texto": "Agora você tem PHQ-9 e risco de suicídio, os dois instrumentos de gravidade clínica.",
-              "fontes": ["linha_cuidado"]
+              "texto": "Agora você tem PHQ-9 e Columbia, os dois instrumentos de gravidade clínica.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_resultados"
+          "proximo": "resultados"
         },
         {
           "id": "recorte",
           "rotulo": "PHQ-9 moderado: é um recorte da dimensão depressiva, que preciso cruzar com o risco e com os fatores sociais",
           "feedbacks": [
             {
-              "quando": { "risco": false },
+              "quando": {
+                "risco": false
+              },
               "tom": "parcial",
               "titulo": "Leitura certa, dado faltando",
-              "texto": "Você leu o PHQ-9 como recorte da dimensão depressiva, como prevê a formação. Mas o cruzamento com o risco ainda não é possível: a escala de risco não foi aplicada.",
-              "fontes": ["matriz_sts2", "linha_cuidado"]
+              "texto": "Você leu o PHQ-9 como recorte da dimensão depressiva, como prevê a formação. Mas o cruzamento com o risco ainda não é possível: a Columbia não foi aplicada.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             },
             {
               "tom": "adequada",
               "titulo": "Leitura em dois eixos",
               "texto": "O PHQ-9 organiza a resposta na dimensão depressiva e não funciona como termômetro geral do sofrimento. A classificação final combina a gravidade clínica com os fatores sociais, que podem elevar a faixa.",
-              "fontes": ["matriz_sts2", "linha_cuidado"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_estratificacao"
+          "proximo": "estratificacao"
         },
         {
           "id": "diagnostico",
@@ -552,38 +1093,52 @@
               "titulo": "Rastreio não é diagnóstico",
               "texto": "O PHQ-9 é instrumento de rastreio e de estratificação na dimensão depressiva. A etapa de rastreio coleta dados antes de qualquer decisão sobre gravidade, e a estratificação não depende de diagnóstico prévio.",
               "alternativa": "Ler o escore como faixa (10–19, moderada) e cruzá-lo com o risco e os fatores sociais.",
-              "fontes": ["linha_cuidado", "matriz_sts2"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_estratificacao"
+          "proximo": "estratificacao"
         },
         {
           "id": "variante_risco",
-          "rotulo": "Treinar uma variante: e se a escala indicasse risco alto?",
-          "requer": { "risco": true, "fez_variante": false },
-          "set": { "fez_variante": true },
+          "rotulo": "Treinar uma variante: e se a Columbia indicasse risco alto?",
+          "requer": {
+            "risco": true,
+            "fez_variante": false
+          },
+          "set": {
+            "fez_variante": true
+          },
           "feedbacks": [
             {
               "tom": "neutra",
               "titulo": "Variante de treino",
               "texto": "Você vai explorar uma situação hipotética. Depois, volta ao caso no ponto em que parou.",
-              "fontes": []
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
           "proximo": "risco_variante"
         }
       ]
     },
-
     "risco_variante": {
       "etapa": 3,
       "status": "validacao_obrigatoria",
       "cenario": "Variante de treino · situação hipotética",
       "narracao": [
-        { "texto": "Esta variante não faz parte do caso original. Imagine que a escala de risco de suicídio tivesse indicado risco alto." }
+        {
+          "texto": "Esta variante não faz parte do caso original. Imagine que a Columbia tivesse indicado risco alto."
+        }
       ],
       "falas": [
-        { "quem": "paciente", "texto": "[Fala a escrever e validar pela equipe clínica]", "placeholder": true }
+        {
+          "quem": "paciente",
+          "texto": "[Fala a escrever e validar pela equipe clínica]",
+          "placeholder": true
+        }
       ],
       "pergunta": "Qual é a sua conduta?",
       "tipo_interacao": "Escolher uma conduta",
@@ -597,21 +1152,28 @@
               "titulo": "Risco muda a conduta, qualquer que seja o escore",
               "texto": "Risco de suicídio alto ou iminente, ou condições de segurança não garantidas, elevam o caso automaticamente para grave. A orientação é acionar a avaliação médica e o fluxo de urgência do município.",
               "placeholder": "[Detalhamento do protocolo de segurança: a escrever e validar por especialistas]",
-              "fontes": ["linha_cuidado", "aip1_depressao", "fluxo_sts2"]
+              "fontes": [
+                "linha_cuidado",
+                "aip1_depressao",
+                "fluxo_sts2"
+              ]
             }
           ],
           "proximo": "risco_variante_fim"
         },
         {
           "id": "seguir_aip1",
-          "rotulo": "Seguir com o acolhimento breve e reavaliar em duas semanas",
+          "rotulo": "Seguir com o acolhimento único e encaminhar ao teleatendimento",
           "feedbacks": [
             {
               "tom": "rever",
               "titulo": "Com risco alto, o caso não segue como leve ou moderado",
-              "texto": "Risco de suicídio identificado em qualquer faixa aciona o protocolo de segurança e o fluxo de urgência, independentemente do escore do PHQ-9. A reavaliação em duas semanas é conduta para casos leves.",
+              "texto": "Risco de suicídio alto ou iminente eleva o caso automaticamente para grave e aciona o protocolo de segurança e o fluxo de urgência, independentemente do PHQ-9. O teleatendimento não substitui essa resposta.",
               "placeholder": "[Devolutiva completa: a validar por especialistas]",
-              "fontes": ["fluxo_sts2", "linha_cuidado"]
+              "fontes": [
+                "fluxo_sts2",
+                "linha_cuidado"
+              ]
             }
           ],
           "proximo": "risco_variante_fim"
@@ -625,20 +1187,24 @@
               "titulo": "Encaminhar não é transferir",
               "texto": "O caso grave vai para a rede especializada, mas o encaminhamento é uma ampliação do cuidado: pactuar com a pessoa, comunicar o serviço, pedir devolutiva e manter o acompanhamento. Em situação de risco, acionar o fluxo de urgência vem antes.",
               "placeholder": "[Conduta de segurança: a validar por especialistas]",
-              "fontes": ["roteiros_categoria", "linha_cuidado"]
+              "fontes": [
+                "roteiros_categoria",
+                "linha_cuidado"
+              ]
             }
           ],
           "proximo": "risco_variante_fim"
         }
       ]
     },
-
     "risco_variante_fim": {
       "etapa": 3,
       "status": "validacao_obrigatoria",
       "cenario": "Variante de treino · situação hipotética",
       "narracao": [
-        { "texto": "Fim da variante. No caso de Marilene, a escala não indicou risco (resultado provisório)." }
+        {
+          "texto": "Fim da variante. No caso de Marilene, a Columbia não indicou risco (resultado provisório)."
+        }
       ],
       "pergunta": "Pronta(o) para voltar?",
       "tipo_interacao": "Definir o próximo passo",
@@ -647,39 +1213,82 @@
           "id": "voltar_caso",
           "rotulo": "Voltar ao caso de Marilene",
           "sem_feedback": true,
-          "proximo": "enf_resultados"
+          "proximo": "resultados"
         }
       ]
     },
-
-    "enf_estratificacao": {
+    "estratificacao": {
       "etapa": 4,
       "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Você cruza o que sabe nos dois eixos." }
+        {
+          "texto": "Você cruza o que sabe nos dois eixos."
+        }
       ],
       "info": [
         {
           "titulo": "Eixo 2 · Fatores sociais neste caso",
           "itens": [
-            { "texto": "Isolamento ou ausência de rede de apoio: tem rede (pai, filho, amiga Maria, igreja).", "quando": { "rede": true } },
-            { "texto": "Isolamento ou ausência de rede de apoio: não investigado.", "quando": { "rede": false }, "alerta": true },
-            { "texto": "Violência doméstica ou risco no território: não aparece no caso." },
-            { "texto": "Uso problemático de álcool ou outras drogas: não aparece no caso." },
-            { "texto": "Tentativa de suicídio prévia: não registrada no caso." },
-            { "texto": "Condições clínicas associadas (comorbidades, gestação, idade): não registradas para Marilene." },
-            { "texto": "Barreiras de acesso ao cuidado: não registradas." }
+            {
+              "texto": "Isolamento ou ausência de rede de apoio: tem rede (pai, filho, amiga Maria, igreja).",
+              "quando": {
+                "rede": true
+              }
+            },
+            {
+              "texto": "Isolamento ou ausência de rede de apoio: não investigado.",
+              "quando": {
+                "rede": false
+              },
+              "alerta": true
+            },
+            {
+              "texto": "Violência doméstica ou risco no território: não aparece no caso."
+            },
+            {
+              "texto": "Uso problemático de álcool ou outras drogas: não aparece no caso."
+            },
+            {
+              "texto": "Tentativa de suicídio prévia: não registrada no caso."
+            },
+            {
+              "texto": "Condições clínicas associadas (comorbidades, gestação, idade): não registradas para Marilene."
+            },
+            {
+              "texto": "Barreiras de acesso ao cuidado: não registradas."
+            }
           ],
-          "fontes": ["linha_cuidado", "caso_marilene"]
+          "fontes": [
+            "linha_cuidado",
+            "caso_marilene"
+          ]
         },
         {
           "titulo": "Eixo 1 · Gravidade clínica",
           "itens": [
-            { "texto": "PHQ-9: 17 (faixa 10–19).", "quando": { "phq9": true } },
-            { "texto": "Risco de suicídio: não identificado (provisório).", "quando": { "risco": true } },
-            { "texto": "Risco de suicídio: não avaliado.", "quando": { "risco": false }, "alerta": true }
+            {
+              "texto": "PHQ-9: 17 (faixa 10–19).",
+              "quando": {
+                "phq9": true
+              }
+            },
+            {
+              "texto": "Risco de suicídio (Columbia): não identificado (provisório).",
+              "quando": {
+                "risco": true
+              }
+            },
+            {
+              "texto": "Risco de suicídio (Columbia): não avaliado.",
+              "quando": {
+                "risco": false
+              },
+              "alerta": true
+            }
           ],
-          "fontes": ["linha_cuidado"]
+          "fontes": [
+            "linha_cuidado"
+          ]
         }
       ],
       "pergunta": "Em que faixa você classifica o caso?",
@@ -687,340 +1296,395 @@
       "opcoes": [
         {
           "id": "moderado",
-          "rotulo": "Moderado: acompanhamento estruturado na APS, com retaguarda clínica",
-          "set": { "faixa": "moderado" },
+          "rotulo": "Moderado: vai precisar de mais de um acolhimento",
+          "set": {
+            "faixa": "moderado"
+          },
           "feedbacks": [
             {
-              "quando": { "risco": false },
+              "quando": {
+                "risco": false
+              },
               "tom": "parcial",
               "titulo": "Faixa coerente, segurança sem checagem",
-              "texto": "PHQ-9 entre 10 e 19 corresponde à faixa moderada. Mas a classificação foi feita sem avaliar o risco de suicídio, que pode elevar o caso para grave independentemente do escore.",
-              "alternativa": "Aplicar a escala de risco antes de fechar a faixa.",
-              "fontes": ["linha_cuidado", "fluxo_sts2"]
+              "texto": "PHQ-9 entre 10 e 19 corresponde à faixa moderada. Mas a classificação foi feita sem a Columbia, e um risco alto pode elevar o caso para grave independentemente do escore.",
+              "alternativa": "Aplicar a Columbia antes de fechar a faixa.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             },
             {
-              "quando": { "rede": false },
+              "quando": {
+                "rede": false
+              },
               "tom": "parcial",
               "titulo": "Faixa coerente, Eixo 2 incompleto",
               "texto": "PHQ-9 de 17, sem risco identificado, corresponde à faixa moderada. A rede de apoio não foi investigada: múltiplos fatores sociais poderiam elevar um caso moderado para grave.",
-              "fontes": ["linha_cuidado"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             },
             {
               "tom": "adequada",
               "titulo": "Moderado",
-              "texto": "PHQ-9 na faixa 10–19, risco não identificado e nenhum fator do Eixo 2 que eleve a faixa. A conduta esperada é acompanhamento estruturado na APS, com retaguarda clínica de enfermagem e medicina, e avaliação da indicação de psicofármaco.",
+              "texto": "PHQ-9 na faixa 10–19, Columbia sem risco identificado e nenhum fator do Eixo 2 que eleve a faixa. Marilene vai precisar de mais de um acolhimento: você conclui o acolhimento único agora e encaminha ao teleatendimento de saúde mental para a continuidade.",
               "considerar": "A sobrecarga como cuidadora e a insegurança financeira não estão nominalmente na lista do Eixo 2. Vale discutir em tutoria como esses fatores entram na leitura do caso.",
-              "fontes": ["linha_cuidado", "fluxo_sts2"]
+              "fontes": [
+                "linha_cuidado",
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_mod_plano"
+          "proximo": "aip1"
         },
         {
           "id": "leve",
-          "rotulo": "Leve: acolhimento breve único e reavaliação em duas semanas",
-          "set": { "faixa": "leve" },
+          "rotulo": "Leve: o acolhimento único deve bastar, com reavaliação em duas semanas",
+          "set": {
+            "faixa": "leve"
+          },
           "feedbacks": [
             {
               "tom": "rever",
               "titulo": "O escore está acima da faixa leve",
-              "texto": "A faixa leve corresponde a PHQ-9 entre 5 e 9 sem fatores sociais relevantes. Com 17 pontos, Marilene está na faixa moderada, que pede acompanhamento estruturado.",
-              "alternativa": "Classificar como moderado e propor o acolhimento estruturado.",
-              "fontes": ["linha_cuidado", "fluxo_sts2"]
+              "texto": "A faixa leve corresponde a PHQ-9 entre 5 e 9 sem fatores sociais relevantes. Com 17 pontos, Marilene está na faixa moderada e vai precisar de mais de um acolhimento.",
+              "alternativa": "Classificar como moderado e encaminhar ao teleatendimento depois do acolhimento único.",
+              "fontes": [
+                "linha_cuidado",
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_leve"
+          "proximo": "leve"
         },
         {
           "id": "grave",
           "rotulo": "Grave: encaminhar para o CAPS",
-          "set": { "faixa": "grave" },
+          "set": {
+            "faixa": "grave"
+          },
           "feedbacks": [
             {
               "tom": "rever",
               "titulo": "Os critérios de grave não aparecem aqui",
-              "texto": "A faixa grave vale para PHQ-9 de 20 a 27, quadro grave ou persistente, risco de suicídio alto ou iminente, condições de segurança não garantidas ou caso moderado com múltiplos fatores sociais. Nada disso aparece no caso. A APS é estratégica justamente para acompanhar casos como este, com a rede especializada focando nos moderados a graves.",
-              "alternativa": "Classificar como moderado e acompanhar na APS, com matriciamento se precisar.",
-              "fontes": ["linha_cuidado"]
+              "texto": "A faixa grave vale para PHQ-9 de 20 a 27, quadro grave ou persistente, risco de suicídio alto ou iminente, condições de segurança não garantidas ou caso moderado com múltiplos fatores sociais. Nada disso aparece no caso. A rede especializada é para os casos graves; Marilene pode seguir na APS e no teleatendimento.",
+              "alternativa": "Classificar como moderado: acolhimento único e encaminhamento ao teleatendimento.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_grave"
+          "proximo": "grave"
         }
       ]
     },
-
-    "enf_mod_plano": {
+    "aip1": {
       "etapa": 4,
-      "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Você explica a Marilene o que entendeu da conversa e dos resultados, e conversa sobre os próximos passos.", "quando": { "atrasou": false } },
-        { "texto": "O acompanhamento estruturado de Marilene começa mais tarde do que poderia. Você retoma com ela os próximos passos.", "quando": { "atrasou": true } }
-      ],
-      "pergunta": "Como você constrói o plano com ela?",
-      "tipo_interacao": "Escolher uma conduta",
-      "opcoes": [
         {
-          "id": "estruturado_com_medica",
-          "rotulo": "Propor encontros de acompanhamento estruturado e combinar uma avaliação com a médica sobre a indicação de medicação, decidindo junto com ela",
-          "respostas": [
-            { "quem": "paciente", "texto": "Tá bom. Acho que eu preciso mesmo de ajuda." }
-          ],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Plano compartilhado e com retaguarda",
-              "texto": "No caso moderado, a enfermagem conduz o acompanhamento estruturado e aciona a médica para avaliar a indicação de psicofármaco. A medicação, quando indicada, é uso racional e complementar às abordagens psicossociais. Construir o próximo passo com a pessoa é parte do plano terapêutico singular.",
-              "fontes": ["fluxo_sts2", "linha_cuidado", "aip1_depressao"]
-            }
-          ],
-          "proximo": "enf_mod_area"
-        },
-        {
-          "id": "so_medicacao",
-          "rotulo": "Encaminhar para a médica prescrever medicação e encerrar o acompanhamento de enfermagem",
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "A medicação complementa, não substitui",
-              "texto": "O uso de medicação na APS é racional e complementar, associado a abordagens psicossociais. No fluxo, a médica avalia, maneja o psicofármaco e devolve o caso à enfermagem para seguimento.",
-              "alternativa": "Combinar o acompanhamento estruturado com a avaliação médica.",
-              "fontes": ["linha_cuidado", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "enf_med_devolve"
-        },
-        {
-          "id": "sem_medica",
-          "rotulo": "Começar o acompanhamento estruturado sem envolver a médica",
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "Faltou a retaguarda clínica",
-              "texto": "O acompanhamento estruturado é o caminho certo para o caso moderado. A linha de cuidado prevê retaguarda clínica (enfermagem e medicina) e avaliação da indicação de psicofármaco nessa faixa.",
-              "alternativa": "Combinar com a médica da equipe uma avaliação clínica.",
-              "fontes": ["linha_cuidado", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "enf_mod_area"
+          "texto": "Você segue com o acolhimento único: nomear o foco, fazer psicoeducação e construir com Marilene um pequeno plano para os próximos dias."
         }
-      ]
-    },
-
-    "enf_med_devolve": {
-      "etapa": 4,
-      "cenario": "Unidade de Saúde da Família",
-      "narracao": [
-        { "texto": "A médica avalia Marilene e, como prevê o fluxo, devolve o caso para o seguimento com a enfermagem." }
       ],
-      "pergunta": "O caso voltou para você. Como segue?",
-      "tipo_interacao": "Definir o próximo passo",
-      "opcoes": [
-        {
-          "id": "assumir_estruturado",
-          "rotulo": "Iniciar o acompanhamento estruturado com Marilene",
-          "set": { "atrasou": true },
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Cada categoria no seu ponto",
-              "texto": "A médica faz a retaguarda clínica e o manejo do psicofármaco; a enfermagem conduz o acompanhamento estruturado. O cuidado ficou dividido como prevê o fluxo, com algum atraso.",
-              "fontes": ["fluxo_sts2", "matriz_sts2"]
-            }
-          ],
-          "proximo": "enf_mod_area"
-        }
-      ]
-    },
-
-    "enf_mod_area": {
-      "etapa": 5,
-      "cenario": "Encontros 2 e 3 · acompanhamento estruturado",
-      "narracao": [
-        { "texto": "No segundo encontro, você revisa com Marilene os sintomas da última semana e define o foco do trabalho." }
-      ],
-      "pergunta": "Qual área-problema faz mais sentido trabalhar?",
+      "pergunta": "Como você conduz o fechamento do acolhimento?",
       "tipo_interacao": "Escolher uma abordagem de cuidado",
       "opcoes": [
         {
-          "id": "transicao",
-          "rotulo": "Transição de papéis: de filha para cuidadora do pai",
+          "id": "plano_junto",
+          "rotulo": "“Pelo que conversamos, cuidar de tudo sozinha tem pesado muito. O que você acha que pode fazer nesta semana que te ajudaria um pouco? Quem pode te apoiar?”",
           "respostas": [
-            { "quem": "paciente", "texto": "Me sinto insegura. Penso que, se algo acontecer com meu pai, não sei como vai ser financeiramente." },
-            { "quem": "paciente", "texto": "Tenho medo de não dar conta de tudo. É muita responsabilidade." }
+            {
+              "quem": "paciente",
+              "texto": "Às vezes ajuda quando consigo conversar com minha amiga ou ir à igreja. Tento pensar em viver o presente."
+            }
           ],
-          "revela": ["interpessoal"],
+          "revela": [
+            "rede",
+            "interpessoal"
+          ],
           "feedbacks": [
             {
-              "quando": { "interpessoal": false, "linha_tempo": false },
               "tom": "adequada",
-              "titulo": "Área bem escolhida",
-              "texto": "A mudança de papel (de filha para cuidadora), a insegurança com o futuro e a sobrecarga do cuidado são a área-problema deste caso. Na escuta inicial, perguntar pelo impacto nas relações ou montar a linha do tempo teria trazido esse foco mais cedo.",
-              "fontes": ["caso_marilene", "exercicios_marilene"]
+              "titulo": "O plano partiu dela",
+              "texto": "O roteiro de acolhimento único retoma o foco, pergunta o que a pessoa pode fazer nos próximos dias, o que já ajudou antes e quem pode apoiar. Marilene trouxe a amiga, a igreja e o foco no presente como recursos.",
+              "considerar": "Checar se a ação é viável com as dificuldades que ela enfrenta e, se não for, ajustar para algo menor.",
+              "fontes": [
+                "roteiro_sessao_unica",
+                "dramatizacao"
+              ]
+            }
+          ],
+          "proximo": "proximo_passo"
+        },
+        {
+          "id": "lista_pronta",
+          "rotulo": "Entregar uma lista de orientações: dormir melhor, se alimentar, descansar e pedir ajuda",
+          "requer": {
+            "lista_pronta": false
+          },
+          "set": {
+            "lista_pronta": true
+          },
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "É, eu sei… mas não tem como."
+            }
+          ],
+          "feedbacks": [
+            {
+              "tom": "rever",
+              "titulo": "Orientação pronta não vira plano",
+              "texto": "O acolhimento usa linguagem colaborativa e não diretiva, e o plano é construído com a pessoa, a partir do que ela pode e quer fazer. Uma lista genérica ignora o que Marilene contou sobre a rotina de cuidado com o pai.",
+              "alternativa": "Perguntar o que já ajudou antes e quem pode apoiá-la.",
+              "fontes": [
+                "roteiro_sessao_unica",
+                "aip_4_encontros"
+              ]
+            }
+          ],
+          "proximo": "aip1"
+        },
+        {
+          "id": "pular_plano",
+          "rotulo": "Pular o plano e ir direto ao encaminhamento",
+          "set": {
+            "sem_plano": true
+          },
+          "feedbacks": [
+            {
+              "tom": "parcial",
+              "titulo": "O acolhimento ficou sem fechamento",
+              "texto": "O acolhimento único tem começo, meio e fim. O fechamento inclui uma tarefa ou observação para a semana e orientações de como buscar ajuda se piorar. Mesmo com encaminhamento, a pessoa sai com algo concreto.",
+              "alternativa": "Construir com ela uma pequena ação possível antes de falar do encaminhamento.",
+              "fontes": [
+                "aip1_depressao",
+                "roteiro_sessao_unica"
+              ]
+            }
+          ],
+          "proximo": "proximo_passo"
+        }
+      ]
+    },
+    "proximo_passo": {
+      "etapa": 5,
+      "narracao": [
+        {
+          "texto": "O acolhimento único está concluído."
+        }
+      ],
+      "pergunta": "Qual é o próximo passo do cuidado de Marilene?",
+      "tipo_interacao": "Definir o próximo passo",
+      "opcoes": [
+        {
+          "id": "tele_qualificado",
+          "rotulo": "Explicar a ela como funciona o teleatendimento e combinar o encaminhamento, registrar, avisar o serviço, pedir retorno e manter o acompanhamento pela equipe",
+          "respostas": [
+            {
+              "quem": "paciente",
+              "texto": "Tá bom. Acho que eu preciso mesmo de ajuda."
+            }
+          ],
+          "feedbacks": [
+            {
+              "quando": {
+                "perfil_medica": true
+              },
+              "tom": "adequada",
+              "titulo": "Encaminhar é ampliar o cuidado",
+              "texto": "Quem precisa de mais de um acolhimento segue para o teleatendimento de saúde mental. O encaminhamento tem um antes, um durante e um depois: pactuar com a pessoa, registrar e comunicar o serviço, pedir devolutiva e manter o acompanhamento.",
+              "considerar": "Como médica, você ainda pode avaliar com ela a indicação de medicação.",
+              "fontes": [
+                "definicao_equipe",
+                "roteiros_categoria"
+              ]
             },
             {
               "tom": "adequada",
-              "titulo": "Área bem escolhida",
-              "texto": "A mudança de papel (de filha para cuidadora), a insegurança com o futuro e a sobrecarga do cuidado aparecem desde a escuta inicial. Nomear a área-problema dá foco aos encontros.",
-              "fontes": ["caso_marilene", "exercicios_marilene", "escala_supervisao"]
+              "titulo": "Encaminhar é ampliar o cuidado",
+              "texto": "Quem precisa de mais de um acolhimento segue para o teleatendimento de saúde mental. O encaminhamento tem um antes, um durante e um depois: pactuar com a pessoa, registrar e comunicar o serviço, pedir devolutiva e manter o acompanhamento.",
+              "considerar": "No caso moderado, a linha de cuidado também prevê avaliar a indicação de psicofármaco com a médica da equipe.",
+              "fontes": [
+                "definicao_equipe",
+                "roteiros_categoria",
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_mod_sobrecarga"
+          "proximo": [
+            {
+              "quando": {
+                "perfil_medica": true
+              },
+              "no": "med_psicofarmaco"
+            },
+            {
+              "no": "fim_tele"
+            }
+          ]
         },
         {
-          "id": "luto",
-          "rotulo": "Luto",
-          "requer": { "tentou_luto": false },
-          "set": { "tentou_luto": true },
+          "id": "numero",
+          "rotulo": "Passar o número do teleatendimento e pedir que ela ligue quando puder",
+          "requer": {
+            "so_numero": false
+          },
           "feedbacks": [
             {
               "tom": "parcial",
-              "titulo": "O caso não aponta luto",
-              "texto": "Há perdas na história de Marilene (divórcio, emprego), mas o sofrimento atual que ela descreve está ligado à sobrecarga e à mudança de papel como cuidadora.",
-              "alternativa": "Rever o que Marilene trouxe sobre o momento atual.",
-              "fontes": ["caso_marilene"]
+              "titulo": "O encaminhamento ficou solto",
+              "texto": "Encaminhar não é só indicar o serviço. Sem combinar com Marilene, avisar o teleatendimento e pedir retorno, a equipe não sabe se ela chegou ao cuidado. A APS segue responsável pelo acompanhamento longitudinal.",
+              "alternativa": "Combinar o encaminhamento com ela, registrar, comunicar o serviço e pedir retorno.",
+              "fontes": [
+                "roteiros_categoria",
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_mod_area"
+          "proximo": "fim_tele_solto"
         },
         {
-          "id": "conflito",
-          "rotulo": "Conflitos interpessoais com o filho",
-          "requer": { "tentou_conflito": false },
-          "set": { "tentou_conflito": true },
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "Nada no caso indica conflito",
-              "texto": "Marilene se preocupa com o futuro do filho, que ainda depende dela, mas não relata conflito com ele. A área-problema precisa partir do que a pessoa trouxe.",
-              "fontes": ["caso_marilene"]
-            }
-          ],
-          "proximo": "enf_mod_area"
-        }
-      ]
-    },
-
-    "enf_mod_sobrecarga": {
-      "etapa": 5,
-      "cenario": "Encontro 3 · acompanhamento estruturado",
-      "narracao": [
-        { "texto": "Marilene volta a falar do peso de cuidar de tudo sozinha." }
-      ],
-      "pergunta": "Como você apoia Marilene a lidar com a sobrecarga?",
-      "tipo_interacao": "Escolher uma abordagem de cuidado",
-      "opcoes": [
-        {
-          "id": "plano_acao",
-          "rotulo": "Construir com ela uma pequena ação possível para a semana: o que já ajudou antes, quem pode apoiar e se dá para fazer",
-          "respostas": [
-            { "quem": "paciente", "texto": "Às vezes ajuda quando consigo conversar com minha amiga ou ir à igreja. Tento pensar em viver o presente." }
-          ],
-          "revela": ["rede"],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "O plano partiu dos recursos dela",
-              "texto": "O roteiro de plano de ação pergunta o que já ajudou antes, quem pode apoiar e se a ação é viável, ajustando para algo menor quando preciso. Marilene trouxe a amiga, a igreja e o foco no presente como recursos.",
-              "fontes": ["roteiro_sessao_unica", "dramatizacao"]
-            }
-          ],
-          "proximo": "enf_mod_encerramento"
-        },
-        {
-          "id": "recurso_comunitario",
-          "rotulo": "Indicar um grupo da eMulti ou outro recurso comunitário do território",
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Recurso comunitário no fluxo",
-              "texto": "Grupos e recursos comunitários entram no fluxo de forma estruturada, como continuidade ou indicação ao longo do acompanhamento. Funciona melhor combinado a uma ação que Marilene escolha e veja como possível.",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "enf_mod_encerramento"
-        },
-        {
-          "id": "instituicao",
-          "rotulo": "Dizer a ela que precisa procurar uma instituição para cuidar do pai",
-          "requer": { "sugeriu_instituicao": false },
-          "set": { "sugeriu_instituicao": true },
+          "id": "voltar_comigo",
+          "rotulo": "Marcar para ela voltar e conversar com você toda semana",
+          "requer": {
+            "voltar_comigo": false
+          },
+          "set": {
+            "voltar_comigo": true
+          },
           "feedbacks": [
             {
               "tom": "rever",
-              "titulo": "A solução veio de fora",
-              "texto": "O acolhimento usa linguagem colaborativa e não diretiva, e o plano é construído com a pessoa, a partir do que ela pode e quer fazer. Uma solução trazida pronta tira de Marilene a decisão sobre a própria vida.",
-              "alternativa": "Perguntar o que já ajudou antes e quem pode apoiá-la.",
-              "fontes": ["roteiro_sessao_unica", "aip_4_encontros"]
+              "titulo": "A continuidade é do teleatendimento",
+              "texto": "Na organização do cuidado em Recife, o profissional da unidade faz o acolhimento único. Quem precisa ou pede mais de um acolhimento segue para o serviço de teleatendimento de saúde mental, e a equipe mantém o acompanhamento longitudinal.",
+              "alternativa": "Encaminhar ao teleatendimento, combinando com Marilene e avisando o serviço.",
+              "fontes": [
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_mod_sobrecarga"
+          "proximo": "proximo_passo"
+        },
+        {
+          "id": "caps",
+          "rotulo": "Encaminhar ao CAPS",
+          "requer": {
+            "tentou_caps": false
+          },
+          "set": {
+            "tentou_caps": true
+          },
+          "feedbacks": [
+            {
+              "tom": "rever",
+              "titulo": "Moderado não é perfil de CAPS",
+              "texto": "A rede especializada é para os casos graves. Marilene está na faixa moderada, sem risco identificado: a continuidade é pelo teleatendimento, com a equipe da APS acompanhando.",
+              "fontes": [
+                "linha_cuidado",
+                "definicao_equipe"
+              ]
+            }
+          ],
+          "proximo": "proximo_passo"
         }
       ]
     },
-
-    "enf_mod_encerramento": {
+    "med_psicofarmaco": {
       "etapa": 5,
-      "cenario": "Encontro 4 · encerramento",
+      "status": "placeholder",
+      "cenario": "Unidade de Saúde da Família · consultório",
       "narracao": [
-        { "texto": "Último encontro do ciclo. PHQ-9 atual: 8. Escala de humor: 8 de 10." }
+        {
+          "texto": "Encaminhamento combinado. Você conversa com Marilene sobre a indicação de medicação."
+        }
       ],
-      "revela_ao_entrar": ["phq9_final"],
-      "pergunta": "Como você encerra o ciclo?",
-      "tipo_interacao": "Definir o próximo passo",
+      "info": [
+        {
+          "titulo": "Conteúdo em construção",
+          "itens": [
+            {
+              "texto": "O módulo de manejo básico de psicofármacos na APS está marcado como “a criar” na trilha. As alternativas abaixo usam só os princípios já registrados no fluxo.",
+              "alerta": true
+            }
+          ],
+          "fontes": [
+            "roteiros_categoria"
+          ]
+        }
+      ],
+      "pergunta": "Como você conduz a decisão sobre medicação?",
+      "tipo_interacao": "Escolher uma conduta",
       "opcoes": [
         {
-          "id": "atividade_encerramento",
-          "rotulo": "Fazer a atividade de encerramento: o que mudou, sinais de alerta e com quem contar",
-          "respostas": [
-            { "quem": "paciente", "texto": "Antes eu estava muito ansiosa e sobrecarregada. Agora consigo viver mais o presente." },
-            { "quem": "paciente", "texto": "Se eu voltar a ficar ansiosa, sei que vou perder o sono e pensar demais no futuro." },
-            { "quem": "paciente", "texto": "Quando isso acontecer, quero conversar com a minha amiga e pedir apoio na igreja." }
-          ],
+          "id": "decisao_compartilhada",
+          "rotulo": "Decidir junto com Marilene, com plano de reavaliação e de desmame, mantendo o teleatendimento",
           "feedbacks": [
             {
               "tom": "adequada",
-              "titulo": "Encerramento com plano de prevenção",
-              "texto": "A atividade de encerramento consolida o que mudou, ajuda a reconhecer sinais de recaída e define com quem contar. É requisito específico do quarto atendimento na supervisão.",
-              "fontes": ["escala_supervisao", "dramatizacao", "aip_4_encontros"]
+              "titulo": "Uso racional e compartilhado",
+              "texto": "O fluxo pede manejo que evite subdose e garanta reavaliação e desmame. A medicação é complementar às abordagens psicossociais, e a decisão é construída com a pessoa.",
+              "placeholder": "[Orientações específicas de psicofármaco: a criar e validar]",
+              "fontes": [
+                "fluxo_sts2",
+                "linha_cuidado",
+                "aip1_depressao"
+              ]
             }
           ],
-          "proximo": "fim_moderado"
+          "proximo": "fim_tele"
         },
         {
-          "id": "encerrar_simples",
-          "rotulo": "Encerrar: os sintomas melhoraram e ela não precisa mais vir",
+          "id": "sem_retorno",
+          "rotulo": "Iniciar com dose baixa, sem data de retorno",
+          "requer": {
+            "med_sem_retorno": false
+          },
+          "set": {
+            "med_sem_retorno": true
+          },
           "feedbacks": [
             {
-              "tom": "parcial",
-              "titulo": "Melhorou, mas sem plano para depois",
-              "texto": "A melhora é real (PHQ-9 de 17 para 8), mas encerrar sem combinar sinais de alerta e apoios deixa Marilene sem recurso para uma recaída. A equipe segue responsável pelo acompanhamento longitudinal.",
-              "alternativa": "Fazer a atividade de encerramento antes de fechar o ciclo.",
-              "fontes": ["escala_supervisao", "linha_cuidado"]
+              "tom": "rever",
+              "titulo": "Sem plano de reavaliação",
+              "texto": "O fluxo pede evitar subdose e garantir plano de reavaliação e desmame.",
+              "placeholder": "[Devolutiva completa: a criar e validar]",
+              "fontes": [
+                "fluxo_sts2"
+              ]
             }
           ],
-          "proximo": "fim_moderado_sem_plano"
+          "proximo": "med_psicofarmaco"
         },
         {
-          "id": "sem_prazo",
-          "rotulo": "Manter encontros semanais, sem data para terminar",
+          "id": "substitui",
+          "rotulo": "Considerar que a medicação dispensa o teleatendimento",
+          "requer": {
+            "med_substitui": false
+          },
+          "set": {
+            "med_substitui": true
+          },
           "feedbacks": [
             {
-              "tom": "parcial",
-              "titulo": "O acolhimento estruturado é breve",
-              "texto": "O ciclo é breve, estruturado e focado, com objetivo claro em cada sessão. A continuidade se dá pelo acompanhamento longitudinal da equipe e por nova avaliação se houver piora, não por encontros sem fim.",
-              "alternativa": "Encerrar o ciclo com a atividade de encerramento e combinar como ela busca ajuda se precisar.",
-              "fontes": ["aip_4_encontros", "linha_cuidado"]
+              "tom": "rever",
+              "titulo": "Complementar, não substituto",
+              "texto": "Na linha de cuidado, o uso de medicação é racional e complementar, associado às abordagens psicossociais, como o acompanhamento no teleatendimento.",
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "fim_moderado"
+          "proximo": "med_psicofarmaco"
         }
       ]
     },
-
-    "enf_leve": {
+    "leve": {
       "etapa": 4,
       "cenario": "Unidade de Saúde da Família · sala de acolhimento",
       "narracao": [
-        { "texto": "Você conduz um acolhimento breve único, com começo, meio e fim, e combina uma reavaliação em duas semanas." }
+        {
+          "texto": "Você conclui o acolhimento único, com começo, meio e fim, e combina uma reavaliação em duas semanas."
+        }
       ],
       "pergunta": "Ao fechar o encontro, o que você combina com Marilene?",
       "tipo_interacao": "Definir o próximo passo",
@@ -1033,10 +1697,12 @@
               "tom": "adequada",
               "titulo": "Fechamento completo",
               "texto": "Tarefa ou observação para a semana, orientações de segurança, reavaliação combinada e registro: é o fechamento previsto para o acolhimento breve.",
-              "fontes": ["aip1_depressao"]
+              "fontes": [
+                "aip1_depressao"
+              ]
             }
           ],
-          "proximo": "enf_leve_reavaliacao"
+          "proximo": "leve_reavaliacao"
         },
         {
           "id": "so_data",
@@ -1046,55 +1712,73 @@
               "tom": "parcial",
               "titulo": "Faltaram orientações de segurança",
               "texto": "O fechamento do acolhimento breve inclui reforçar como buscar ajuda antes da reavaliação, caso a pessoa piore.",
-              "fontes": ["aip1_depressao"]
+              "fontes": [
+                "aip1_depressao"
+              ]
             }
           ],
-          "proximo": "enf_leve_reavaliacao"
+          "proximo": "leve_reavaliacao"
         }
       ]
     },
-
-    "enf_leve_reavaliacao": {
+    "leve_reavaliacao": {
       "etapa": 5,
       "status": "provisorio",
       "cenario": "Duas semanas depois · reavaliação",
       "narracao": [
-        { "texto": "Na reavaliação, Marilene relata que segue cansada e dormindo mal.", "provisorio": true }
+        {
+          "texto": "Na reavaliação, Marilene relata que segue cansada e dormindo mal, e diz que gostaria de continuar conversando com alguém.",
+          "provisorio": true
+        }
       ],
       "pergunta": "O que você faz?",
       "tipo_interacao": "Definir o próximo passo",
       "opcoes": [
         {
           "id": "reestratificar",
-          "rotulo": "Refazer a avaliação com os dados atuais e retomar a estratificação",
-          "set": { "atrasou": true },
+          "rotulo": "Refazer a avaliação com os dados atuais e encaminhar ao teleatendimento",
+          "set": {
+            "atrasou": true
+          },
           "respostas": [
-            { "quem": "narrador", "texto": "Ao rever os dados, você nota que o PHQ-9 de 17 já estava na faixa moderada desde o primeiro encontro." }
+            {
+              "quem": "narrador",
+              "texto": "Ao rever os dados, você nota que o PHQ-9 de 17 já estava na faixa moderada desde o primeiro encontro."
+            }
           ],
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "A reavaliação corrigiu o rumo",
-              "texto": "Quando a pessoa segue mal, a linha de cuidado prevê nova reavaliação, retomando a estratificação com os dados atuais. Aqui, ela revelou que o caso pedia acompanhamento estruturado desde o início.",
-              "fontes": ["linha_cuidado"]
+              "texto": "Quando a pessoa segue mal, a linha de cuidado prevê nova avaliação, retomando a estratificação. E quem precisa ou pede mais de um acolhimento segue para o teleatendimento de saúde mental.",
+              "fontes": [
+                "linha_cuidado",
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_mod_plano"
+          "proximo": "proximo_passo"
         },
         {
-          "id": "novo_breve",
-          "rotulo": "Oferecer um novo acolhimento breve para outra questão",
-          "set": { "atrasou": true },
+          "id": "outro_unico",
+          "rotulo": "Fazer você mesma um novo acolhimento único",
+          "requer": {
+            "outro_unico": false
+          },
+          "set": {
+            "outro_unico": true
+          },
           "feedbacks": [
             {
-              "tom": "parcial",
-              "titulo": "Opção prevista, mas o escore pedia mais",
-              "texto": "Um novo acolhimento breve é um dos caminhos previstos na reavaliação. Neste caso, porém, o PHQ-9 de 17 já indicava a faixa moderada, que pede acompanhamento estruturado.",
-              "alternativa": "Retomar a estratificação e seguir para o acompanhamento estruturado.",
-              "fontes": ["fluxo_sts2", "aip1_depressao"]
+              "tom": "rever",
+              "titulo": "Mais de um acolhimento vai para o teleatendimento",
+              "texto": "Marilene pediu para continuar conversando. Pela organização do cuidado, quem precisa ou pede mais de um acolhimento é encaminhado ao serviço de teleatendimento de saúde mental.",
+              "fontes": [
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_mod_plano"
+          "proximo": "leve_reavaliacao"
         },
         {
           "id": "encerrar_leve",
@@ -1103,20 +1787,24 @@
             {
               "tom": "rever",
               "titulo": "Quem segue mal precisa de um próximo passo",
-              "texto": "Na reavaliação, se a pessoa segue mal, o fluxo prevê novo acolhimento, grupo ou recurso comunitário, matriciamento ou avaliação médica. Encerrar deixa Marilene sem cuidado.",
-              "fontes": ["fluxo_sts2", "aip1_depressao"]
+              "texto": "Na reavaliação, se a pessoa segue mal, ela precisa de um caminho: aqui, o encaminhamento ao teleatendimento. Encerrar deixa Marilene sem cuidado.",
+              "fontes": [
+                "linha_cuidado",
+                "definicao_equipe"
+              ]
             }
           ],
           "proximo": "fim_leve_encerrado"
         }
       ]
     },
-
-    "enf_grave": {
+    "grave": {
       "etapa": 4,
       "cenario": "Unidade de Saúde da Família",
       "narracao": [
-        { "texto": "Você decide encaminhar Marilene ao CAPS." }
+        {
+          "texto": "Você decide encaminhar Marilene ao CAPS."
+        }
       ],
       "pergunta": "Como você faz esse encaminhamento?",
       "tipo_interacao": "Escolher entre possibilidades de encaminhamento",
@@ -1129,10 +1817,12 @@
               "tom": "rever",
               "titulo": "Encaminhar é ampliar o cuidado",
               "texto": "O encaminhamento tem um antes, um durante e um depois: avaliar e pactuar com a pessoa, registrar e comunicar o serviço de referência, pedir devolutiva e manter o acompanhamento. Uma guia entregue não garante nada disso.",
-              "fontes": ["roteiros_categoria"]
+              "fontes": [
+                "roteiros_categoria"
+              ]
             }
           ],
-          "proximo": "enf_grave_retorno"
+          "proximo": "grave_retorno"
         },
         {
           "id": "encaminhamento_qualificado",
@@ -1142,37 +1832,47 @@
               "tom": "parcial",
               "titulo": "Bom encaminhamento, faixa a rever",
               "texto": "O jeito de encaminhar está certo: é ampliação do cuidado, não transferência. A questão é anterior: o caso não preenche os critérios da faixa grave.",
-              "fontes": ["roteiros_categoria", "linha_cuidado"]
+              "fontes": [
+                "roteiros_categoria",
+                "linha_cuidado"
+              ]
             }
           ],
-          "proximo": "enf_grave_retorno"
+          "proximo": "grave_retorno"
         }
       ]
     },
-
-    "enf_grave_retorno": {
+    "grave_retorno": {
       "etapa": 5,
       "status": "provisorio",
       "cenario": "Algumas semanas depois",
       "narracao": [
-        { "texto": "O CAPS acolhe Marilene e devolve o caso para a APS: o quadro é moderado e pode ser acompanhado na atenção primária, com apoio matricial.", "provisorio": true }
+        {
+          "texto": "O CAPS acolhe Marilene e devolve o caso para a APS: o quadro é moderado e pode ser acompanhado fora da rede especializada.",
+          "provisorio": true
+        }
       ],
       "pergunta": "E agora?",
       "tipo_interacao": "Acionar a equipe ou a RAPS",
       "opcoes": [
         {
           "id": "retomar_aps",
-          "rotulo": "Retomar o cuidado na APS e pedir apoio do matriciamento",
-          "set": { "atrasou": true },
+          "rotulo": "Retomar o cuidado na APS e encaminhar ao teleatendimento",
+          "set": {
+            "atrasou": true
+          },
           "feedbacks": [
             {
               "tom": "adequada",
               "titulo": "Cuidado compartilhado",
-              "texto": "O cuidado em saúde mental é contínuo e compartilhado entre os pontos da rede, como acontece com hipertensão e diabetes. A contrarreferência faz parte desse movimento, e o matriciamento apoia a equipe da APS no caso a caso.",
-              "fontes": ["sintese_sts2", "linha_cuidado"]
+              "texto": "O cuidado em saúde mental é contínuo e compartilhado entre os pontos da rede. A contrarreferência faz parte desse movimento. Como Marilene precisa de mais de um acolhimento, a continuidade é pelo teleatendimento, com a equipe acompanhando.",
+              "fontes": [
+                "sintese_sts2",
+                "definicao_equipe"
+              ]
             }
           ],
-          "proximo": "enf_mod_plano"
+          "proximo": "proximo_passo"
         },
         {
           "id": "aguardar",
@@ -1182,548 +1882,53 @@
               "tom": "rever",
               "titulo": "O caso ficou entre dois serviços",
               "texto": "A APS segue responsável pelo acompanhamento longitudinal, com ou sem encaminhamento. Esperar deixa Marilene sem cuidado enquanto os serviços se reorganizam.",
-              "fontes": ["linha_cuidado"]
+              "fontes": [
+                "linha_cuidado"
+              ]
             }
           ],
           "proximo": "fim_grave_sem_cuidado"
         }
       ]
     },
-
-    "acs_inicio": {
-      "etapa": 1,
-      "cenario": "Visita domiciliar",
-      "narracao": [
-        { "texto": "Você é a agente comunitária da área e acompanha a família. O pai de Marilene, de 70 anos, está acamado após um AVC grave. Marilene, 50 anos, é a principal cuidadora e mora também com o filho de 15 anos." },
-        { "texto": "Marilene abre a porta. Parece cansada." }
-      ],
-      "revela_ao_entrar": ["contexto"],
-      "pergunta": "Como você conduz o início da visita?",
-      "tipo_interacao": "Escolher uma pergunta",
-      "opcoes": [
-        {
-          "id": "perguntar_ela",
-          "rotulo": "“E a senhora, como tem andado? Cuidar do seu pai deve exigir muito.”",
-          "respostas": [
-            { "quem": "paciente", "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem. Tenho sentido pouca vontade de fazer as coisas." }
-          ],
-          "revela": ["queixa"],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Você olhou também para quem cuida",
-              "texto": "A visita domiciliar é um lugar onde o sofrimento costuma aparecer. Perguntar pela cuidadora, e não só pelo paciente acamado, trouxe sinais que talvez nunca chegassem nomeados à unidade.",
-              "fontes": ["sintese_sts2", "matriz_sts2"]
-            }
-          ],
-          "proximo": "acs_escuta"
-        },
-        {
-          "id": "so_pai",
-          "rotulo": "Tratar só do pai: medicação, fraldas e cuidados",
-          "requer": { "focou_pai": false },
-          "set": { "focou_pai": true },
-          "respostas": [
-            { "quem": "narrador", "texto": "Marilene responde às perguntas sobre o pai. A visita caminha para o fim." }
-          ],
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "A cuidadora ficou invisível",
-              "texto": "O sofrimento muitas vezes chega disfarçado de queixa do dia a dia ou de idas frequentes à unidade, como as de Marilene para buscar fraldas e medicamentos. Reconhecer esses sinais no território é parte do papel da ACS.",
-              "alternativa": "Perguntar também como ela tem andado.",
-              "fontes": ["matriz_sts2", "caso_marilene"]
-            }
-          ],
-          "proximo": "acs_inicio"
-        },
-        {
-          "id": "phq_acs",
-          "rotulo": "Aplicar o PHQ-9 com ela",
-          "requer": { "acs_tentou_phq": false },
-          "set": { "acs_tentou_phq": true },
-          "status": "conflito_fontes",
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "A escala é da enfermagem e da medicina",
-              "texto": "Na matriz de competências da turma STS2, a ACS identifica sinais de forma qualitativa, sem escala, e leva o caso à enfermagem, que aplica o PHQ-9 e estratifica.",
-              "placeholder": "[Divergência entre documentos: o fluxo de cuidado STS2 diz que a ACS aplica PHQ-9 e o roteiro metodológico por categoria fala em SRQ-20. A equipe precisa definir qual vale.]",
-              "fontes": ["matriz_sts2", "fluxo_sts2", "roteiros_categoria"]
-            }
-          ],
-          "proximo": "acs_inicio"
-        }
-      ]
-    },
-
-    "acs_escuta": {
-      "etapa": 2,
-      "tipo": "hub",
-      "cenario": "Visita domiciliar",
-      "narracao": [
-        { "texto": "Marilene se senta com você na sala." }
-      ],
-      "pergunta": "O que você quer entender melhor?",
-      "tipo_interacao": "Identificar o que ainda precisa ser investigado",
-      "opcoes": [
-        {
-          "id": "linha_tempo",
-          "rotulo": "“Quando a senhora começou a se sentir assim? O que aconteceu na sua vida nos últimos anos?”",
-          "requer": { "linha_tempo": false },
-          "respostas": [
-            { "quem": "paciente", "texto": "Aos 45 perdi meu emprego no hospital. Me senti triste e envergonhada." },
-            { "quem": "paciente", "texto": "Agora, aos 50, cuido do meu pai acamado e me sinto sobrecarregada." }
-          ],
-          "revela": ["linha_tempo"],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Sintoma ligado à história",
-              "texto": "Conectar o sintoma à situação de vida é parte da escuta qualificada. Essa informação ajuda a enfermagem quando o caso chegar à unidade.",
-              "fontes": ["roteiros_categoria"]
-            }
-          ],
-          "proximo": "acs_escuta"
-        },
-        {
-          "id": "circulo",
-          "rotulo": "“Com quem a senhora pode contar hoje?”",
-          "requer": { "rede": false },
-          "respostas": [
-            { "quem": "paciente", "texto": "As pessoas mais próximas de mim são meu pai, meu filho e minha amiga Maria." },
-            { "quem": "paciente", "texto": "Às vezes ajuda quando consigo conversar com minha amiga ou ir à igreja." }
-          ],
-          "revela": ["rede"],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Rede mapeada",
-              "texto": "Conhecer a rede de apoio e os recursos do território é competência central da ACS, que também mantém a lista viva de recursos comunitários.",
-              "fontes": ["matriz_sts2", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "acs_escuta"
-        },
-        {
-          "id": "seguir",
-          "rotulo": "Pensar no próximo passo",
-          "encerra": true,
-          "feedbacks": [
-            {
-              "quando": { "linha_tempo": false, "rede": false },
-              "tom": "parcial",
-              "titulo": "Pouca informação para levar adiante",
-              "texto": "Você sabe da queixa, mas não da história nem da rede de apoio. O que a ACS observa ajuda a enfermagem a fazer um acolhimento melhor.",
-              "fontes": ["fluxo_sts2"]
-            },
-            {
-              "tom": "adequada",
-              "titulo": "Você tem o que levar",
-              "texto": "Queixa, contexto e o que você explorou formam a informação para um encaminhamento qualificado.",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "acs_proximo"
-        }
-      ]
-    },
-
-    "acs_proximo": {
-      "etapa": 4,
-      "cenario": "Visita domiciliar",
-      "narracao": [
-        { "texto": "A visita está chegando ao fim." }
-      ],
-      "pergunta": "O que você faz com o que observou?",
-      "tipo_interacao": "Escolher entre possibilidades de encaminhamento",
-      "opcoes": [
-        {
-          "id": "levar_enfermeira",
-          "rotulo": "Combinar com Marilene e levar o caso à enfermeira, contando o que observou",
-          "respostas": [
-            { "quem": "paciente", "texto": "Tá bom. Acho que eu preciso mesmo de ajuda." }
-          ],
-          "set": { "veio_de_acs": true },
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Encaminhamento interno qualificado",
-              "texto": "A ACS identifica e articula, e não decide sozinha. Levar o caso à enfermagem com a informação do que observou é o encaminhamento previsto no fluxo. Depois, você segue acompanhando o vínculo comunitário.",
-              "considerar": "Diante de qualquer sinal de risco grave, a ACS aciona ajuda imediatamente, sem esperar.",
-              "fontes": ["fluxo_sts2", "matriz_sts2", "roteiros_categoria"]
-            }
-          ],
-          "proximo": "fim_acs_encaminhado"
-        },
-        {
-          "id": "marcar_caps",
-          "rotulo": "Dizer que vai marcar uma consulta para ela no CAPS",
-          "requer": { "acs_caps": false },
-          "set": { "acs_caps": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "A estratificação é da enfermagem",
-              "texto": "No fluxo, a ACS leva o caso à enfermeira, que aplica os instrumentos, estratifica e decide o encaminhamento. Sem essa avaliação, não há como saber se o caso é para a APS ou para a rede especializada.",
-              "fontes": ["fluxo_sts2", "roteiros_categoria"]
-            }
-          ],
-          "proximo": "acs_proximo"
-        },
-        {
-          "id": "orientar_voltar",
-          "rotulo": "Orientar que descanse e voltar a falar disso na visita do mês que vem",
-          "requer": { "acs_adiou": false },
-          "set": { "acs_adiou": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "O cuidado ficou para depois",
-              "texto": "Os sinais que Marilene descreveu pedem uma avaliação. Esperar um mês adia o acolhimento que a enfermagem poderia oferecer agora.",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "acs_proximo"
-        }
-      ]
-    },
-
-    "tec_inicio": {
-      "etapa": 1,
-      "cenario": "Unidade de Saúde da Família · farmácia",
-      "narracao": [
-        { "texto": "Marilene, 50 anos, veio buscar fraldas e medicamentos para o pai, que está acamado. Ela vem com frequência." },
-        { "texto": "Hoje você percebe que ela parece abatida." }
-      ],
-      "pergunta": "O que você faz?",
-      "tipo_interacao": "Escolher uma pergunta",
-      "opcoes": [
-        {
-          "id": "perguntar_reservado",
-          "rotulo": "Perguntar, com cuidado e num canto mais reservado, como ela tem andado",
-          "respostas": [
-            { "quem": "paciente", "texto": "Ah… tenho andado muito cansada. Não durmo direito, não tenho me alimentado bem." }
-          ],
-          "revela": ["queixa", "contexto"],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Primeira escuta no lugar certo",
-              "texto": "A técnica de enfermagem faz a primeira escuta na demanda espontânea (recepção, sala de vacina, procedimentos) e identifica sinais de sofrimento no primeiro contato. Buscar um lugar reservado protege a conversa.",
-              "fontes": ["fluxo_sts2", "matriz_sts2", "roteiro_sessao_unica"]
-            }
-          ],
-          "proximo": "tec_proximo"
-        },
-        {
-          "id": "entregar",
-          "rotulo": "Entregar os itens e seguir o atendimento",
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "O sinal passou",
-              "texto": "Idas frequentes à unidade e queixas do dia a dia são portas por onde o sofrimento costuma chegar sem nome. Reconhecer esse sinal é competência comum a todas as categorias.",
-              "fontes": ["matriz_sts2"]
-            }
-          ],
-          "proximo": "fim_tec_perdido"
-        },
-        {
-          "id": "aconselhar",
-          "rotulo": "“A senhora precisa se cuidar mais, viu?”",
-          "requer": { "tec_aconselhou": false },
-          "set": { "tec_aconselhou": true },
-          "respostas": [
-            { "quem": "paciente", "texto": "É, eu sei…" }
-          ],
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "Conselho no lugar da pergunta",
-              "texto": "Aconselhar antes de perguntar fecha a conversa. A escuta acolhedora começa com uma pergunta aberta.",
-              "fontes": ["roteiro_sessao_unica", "sintese_sts2"]
-            }
-          ],
-          "proximo": "tec_inicio"
-        }
-      ]
-    },
-
-    "tec_proximo": {
-      "etapa": 4,
-      "cenario": "Unidade de Saúde da Família · farmácia",
-      "narracao": [
-        { "texto": "Marilene contou que cuida do pai e tem andado sem energia." }
-      ],
-      "pergunta": "E agora?",
-      "tipo_interacao": "Definir o próximo passo",
-      "opcoes": [
-        {
-          "id": "referenciar",
-          "rotulo": "Explicar que a enfermeira pode conversar com mais calma hoje e referenciar o caso, contando o que você percebeu",
-          "set": { "veio_de_tecnico": true },
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Referenciado à enfermagem",
-              "texto": "No fluxo, a técnica de enfermagem identifica e referencia à enfermeira, que faz o acolhimento e a estratificação. Contar o que percebeu ajuda a dar continuidade.",
-              "fontes": ["fluxo_sts2", "matriz_sts2"]
-            }
-          ],
-          "proximo": "fim_tec_referenciado"
-        },
-        {
-          "id": "phq_tec",
-          "rotulo": "Aplicar o PHQ-9 você mesma",
-          "requer": { "tec_tentou_phq": false },
-          "set": { "tec_tentou_phq": true },
-          "status": "conflito_fontes",
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "A escala fica com a enfermeira",
-              "texto": "Na matriz de competências da turma STS2, a técnica de enfermagem atua sob supervisão da enfermeira, não aplica escala nem conduz acolhimento estruturado.",
-              "placeholder": "[Divergência entre documentos: a tabela de objetivos do fluxo de cuidado STS2 diz que a técnica aplica PHQ-9 e escala de risco. A equipe precisa definir qual vale.]",
-              "fontes": ["matriz_sts2", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "tec_proximo"
-        },
-        {
-          "id": "direto_caps",
-          "rotulo": "Orientar que ela procure o CAPS",
-          "requer": { "tec_caps": false },
-          "set": { "tec_caps": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "O caso pulou a APS",
-              "texto": "Na formação em Santos, uma enfermeira contou que uma usuária chorando foi mandada direto ao CAPS pela chefia, antes de qualquer acolhimento. O fluxo prevê que a técnica referencie à enfermeira, que acolhe e estratifica; só os casos graves seguem para a rede especializada.",
-              "fontes": ["sintese_sts2", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "tec_proximo"
-        }
-      ]
-    },
-
-    "med_inicio": {
-      "etapa": 1,
-      "cenario": "Unidade de Saúde da Família · consultório",
-      "narracao": [
-        { "texto": "A enfermeira da equipe pede sua avaliação clínica. Marilene, 50 anos, cuidadora do pai acamado, está em acompanhamento estruturado na unidade." },
-        { "texto": "Dados da enfermagem: PHQ-9 de 17 (faixa moderada), escala de humor 6. A enfermeira quer discutir a indicação de medicação." }
-      ],
-      "revela_ao_entrar": ["contexto", "queixa", "phq9", "humor"],
-      "pergunta": "Como você começa?",
-      "tipo_interacao": "Escolher uma conduta",
-      "opcoes": [
-        {
-          "id": "avaliacao_clinica",
-          "rotulo": "Fazer a avaliação clínica, incluindo a avaliação de risco, dialogando com os dados da enfermagem",
-          "respostas": [
-            { "quem": "narrador", "texto": "Escala de risco de suicídio: risco não identificado (resultado provisório)." }
-          ],
-          "revela": ["risco"],
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Retaguarda clínica",
-              "texto": "A médica faz a avaliação clínica de casos de risco e conhece o PHQ-9 e a escala de risco para compartilhar a linguagem clínica com a enfermagem.",
-              "fontes": ["matriz_sts2", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "med_psicofarmaco"
-        },
-        {
-          "id": "prescrever_direto",
-          "rotulo": "Prescrever com base no PHQ-9, sem conversar sobre risco",
-          "requer": { "med_direto": false },
-          "set": { "med_direto": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "Risco antes da prescrição",
-              "texto": "A avaliação clínica de risco é atribuição da médica. Um risco alto ou iminente muda toda a conduta, independentemente do escore.",
-              "fontes": ["matriz_sts2", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "med_inicio"
-        },
-        {
-          "id": "assumir_acolhimentos",
-          "rotulo": "Assumir você mesma os encontros de acolhimento",
-          "requer": { "med_assumiu": false },
-          "set": { "med_assumiu": true },
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "Cada categoria no seu ponto",
-              "texto": "No fluxo da turma STS2, a médica não é responsável pelo acolhimento estruturado. A agenda médica fica para a avaliação de risco, o manejo de psicofármacos e a articulação com a rede.",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "med_inicio"
-        }
-      ]
-    },
-
-    "med_psicofarmaco": {
-      "etapa": 4,
-      "status": "placeholder",
-      "cenario": "Unidade de Saúde da Família · consultório",
-      "narracao": [
-        { "texto": "Você avalia a indicação de psicofármaco." }
-      ],
-      "info": [
-        {
-          "titulo": "Conteúdo em construção",
-          "itens": [
-            { "texto": "O módulo de manejo básico de psicofármacos na APS está marcado como “a criar” na trilha. As alternativas abaixo usam só os princípios já registrados no fluxo.", "alerta": true }
-          ],
-          "fontes": ["roteiros_categoria"]
-        }
-      ],
-      "pergunta": "Como você conduz a decisão sobre medicação?",
-      "tipo_interacao": "Escolher uma conduta",
-      "opcoes": [
-        {
-          "id": "decisao_compartilhada",
-          "rotulo": "Decidir junto com Marilene, com plano de reavaliação e de desmame, mantendo o acompanhamento psicossocial",
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Uso racional e compartilhado",
-              "texto": "O fluxo pede manejo que evite subdose e garanta reavaliação e desmame. A medicação é complementar às abordagens psicossociais, e a decisão é construída com a pessoa.",
-              "placeholder": "[Orientações específicas de psicofármaco: a criar e validar]",
-              "fontes": ["fluxo_sts2", "linha_cuidado", "aip1_depressao"]
-            }
-          ],
-          "proximo": "med_devolve"
-        },
-        {
-          "id": "sem_retorno",
-          "rotulo": "Iniciar com dose baixa, sem data de retorno",
-          "requer": { "med_sem_retorno": false },
-          "set": { "med_sem_retorno": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "Sem plano de reavaliação",
-              "texto": "O fluxo pede evitar subdose e garantir plano de reavaliação e desmame.",
-              "placeholder": "[Devolutiva completa: a criar e validar]",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "med_psicofarmaco"
-        },
-        {
-          "id": "substitui",
-          "rotulo": "Considerar que a medicação substitui os encontros de acompanhamento",
-          "requer": { "med_substitui": false },
-          "set": { "med_substitui": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "Complementar, não substituto",
-              "texto": "Na linha de cuidado, o uso de medicação é racional e complementar, associado a abordagens psicossociais e grupos.",
-              "fontes": ["linha_cuidado"]
-            }
-          ],
-          "proximo": "med_psicofarmaco"
-        }
-      ]
-    },
-
-    "med_devolve": {
-      "etapa": 5,
-      "cenario": "Unidade de Saúde da Família",
-      "narracao": [
-        { "texto": "Avaliação feita." }
-      ],
-      "pergunta": "O que acontece com o caso agora?",
-      "tipo_interacao": "Acionar a equipe ou a RAPS",
-      "opcoes": [
-        {
-          "id": "devolver_enfermeira",
-          "rotulo": "Devolver o caso à enfermeira para seguimento e manter a interface com o matriciamento",
-          "feedbacks": [
-            {
-              "tom": "adequada",
-              "titulo": "Fluxo fechado",
-              "texto": "A médica avalia, maneja o psicofármaco e devolve o caso à enfermagem para seguimento, fazendo a interface com o matriciamento.",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "fim_medica"
-        },
-        {
-          "id": "caps_med",
-          "rotulo": "Encaminhar ao CAPS para acompanhamento",
-          "requer": { "med_caps": false },
-          "set": { "med_caps": true },
-          "feedbacks": [
-            {
-              "tom": "rever",
-              "titulo": "Caso moderado segue na APS",
-              "texto": "O caso moderado é acompanhado na APS, com retaguarda clínica. A rede especializada é para casos graves, via matriciamento e fluxo do município.",
-              "fontes": ["linha_cuidado", "fluxo_sts2"]
-            }
-          ],
-          "proximo": "med_devolve"
-        },
-        {
-          "id": "sozinha",
-          "rotulo": "Seguir acompanhando Marilene sozinha",
-          "requer": { "med_sozinha": false },
-          "set": { "med_sozinha": true },
-          "feedbacks": [
-            {
-              "tom": "parcial",
-              "titulo": "O cuidado é de equipe",
-              "texto": "O cuidado é um campo compartilhado: cada categoria contribui no seu ponto. A continuidade do acompanhamento estruturado é da enfermagem.",
-              "fontes": ["fluxo_sts2"]
-            }
-          ],
-          "proximo": "med_devolve"
-        }
-      ]
-    },
-
-    "fim_moderado": {
+    "fim_tele": {
       "tipo": "final",
       "etapa": 5,
-      "titulo": "Cuidado estruturado na APS",
+      "titulo": "Acolhimento único e continuidade no teleatendimento",
       "desfecho": [
-        "Ao longo dos encontros, Marilene teve melhora gradual dos sintomas: PHQ-9 de 17 para 8 e escala de humor de 6 para 8.",
-        "Ela reconheceu a importância de focar no presente, pedir ajuda quando precisar e valorizar a rede de apoio.",
-        "A equipe segue responsável pelo acompanhamento longitudinal. Se houver piora ou ausência, a equipe faz busca ativa e nova estratificação."
+        "Marilene seguiu os acolhimentos com o serviço de teleatendimento de saúde mental, e a equipe da unidade manteve o acompanhamento.",
+        "Ao longo dos encontros, o PHQ-9 caiu de 17 para 8 e a escala de humor subiu de 6 para 8.",
+        "Ela reconheceu a importância de focar no presente, pedir ajuda quando precisar e valorizar a rede de apoio. Se houver piora ou ausência, a equipe faz busca ativa e nova avaliação."
       ],
       "aprendizados": [
         "Escuta antes do instrumento: a queixa nas palavras da pessoa orienta tudo o que vem depois.",
-        "O PHQ-9 é um recorte da dimensão depressiva; a faixa final cruza gravidade clínica e fatores sociais.",
-        "No caso moderado, a enfermagem conduz o acompanhamento estruturado com retaguarda médica.",
-        "O encerramento prepara a pessoa para reconhecer sinais de alerta e saber com quem contar."
+        "PHQ-9 e Columbia formam a gravidade clínica; a faixa final cruza esse eixo com os fatores sociais.",
+        "Todo profissional pode fazer o acolhimento único, que tem começo, meio, fim e um plano construído com a pessoa.",
+        "Quem precisa ou pede mais de um acolhimento segue para o teleatendimento, com encaminhamento combinado e a equipe acompanhando."
       ],
-      "fontes": ["caso_marilene", "linha_cuidado", "fluxo_sts2"]
+      "fontes": [
+        "caso_marilene",
+        "linha_cuidado",
+        "definicao_equipe"
+      ]
     },
-
-    "fim_moderado_sem_plano": {
+    "fim_tele_solto": {
       "tipo": "final",
       "etapa": 5,
-      "titulo": "Melhora sem plano de prevenção",
+      "titulo": "Encaminhamento sem retorno",
       "desfecho": [
-        "Marilene melhorou: PHQ-9 de 17 para 8 e escala de humor de 6 para 8.",
-        "O ciclo terminou sem combinar sinais de alerta e apoios. Se o sono e a preocupação voltarem, ela não tem um caminho combinado com a equipe."
+        "Marilene saiu com o número do teleatendimento.",
+        "Sem combinar com ela, avisar o serviço nem pedir retorno, a equipe não sabe se ela chegou ao cuidado."
       ],
       "aprendizados": [
-        "A atividade de encerramento é parte do cuidado, não uma formalidade.",
-        "A equipe segue responsável pelo acompanhamento longitudinal depois do ciclo."
+        "Encaminhar é ampliar o cuidado: pactuar com a pessoa, registrar, comunicar o serviço e pedir devolutiva.",
+        "A equipe da APS segue responsável pelo acompanhamento longitudinal."
       ],
-      "fontes": ["escala_supervisao", "linha_cuidado"]
+      "fontes": [
+        "roteiros_categoria",
+        "linha_cuidado"
+      ]
     },
-
     "fim_leve_encerrado": {
       "tipo": "final",
       "etapa": 5,
@@ -1732,13 +1937,15 @@
         "Marilene saiu da reavaliação ainda cansada e dormindo mal, sem próximo passo combinado."
       ],
       "aprendizados": [
-        "PHQ-9 de 17 está na faixa moderada (10–19) e pede acompanhamento estruturado.",
-        "Na reavaliação, quem segue mal precisa de um caminho: novo acolhimento, recurso comunitário, matriciamento ou avaliação médica.",
+        "PHQ-9 de 17 está na faixa moderada (10–19): Marilene precisava de mais de um acolhimento.",
+        "Na reavaliação, quem segue mal precisa de um caminho; aqui, o teleatendimento.",
         "Reavaliar é retomar a estratificação com os dados atuais."
       ],
-      "fontes": ["linha_cuidado", "fluxo_sts2"]
+      "fontes": [
+        "linha_cuidado",
+        "definicao_equipe"
+      ]
     },
-
     "fim_grave_sem_cuidado": {
       "tipo": "final",
       "etapa": 5,
@@ -1749,11 +1956,13 @@
       "aprendizados": [
         "A faixa grave tem critérios definidos; PHQ-9 de 17 sem risco identificado não os preenche.",
         "Encaminhar é ampliar o cuidado, não transferir. A APS mantém o acompanhamento longitudinal.",
-        "Contrarreferência e matriciamento fazem parte do cuidado compartilhado."
+        "Contrarreferência faz parte do cuidado compartilhado; a continuidade, aqui, é pelo teleatendimento."
       ],
-      "fontes": ["linha_cuidado", "sintese_sts2"]
+      "fontes": [
+        "linha_cuidado",
+        "sintese_sts2"
+      ]
     },
-
     "fim_perdido": {
       "tipo": "final",
       "etapa": 1,
@@ -1767,42 +1976,11 @@
         "Aconselhar antes de escutar costuma fechar a conversa.",
         "Uma pergunta aberta sobre sono, apetite ou o que tem sido mais difícil abre espaço para o acolhimento."
       ],
-      "fontes": ["matriz_sts2", "roteiro_sessao_unica"]
+      "fontes": [
+        "aip1_depressao",
+        "roteiro_sessao_unica"
+      ]
     },
-
-    "fim_acs_encaminhado": {
-      "tipo": "final",
-      "etapa": 4,
-      "titulo": "Caso levado à enfermagem",
-      "desfecho": [
-        "Você levou o caso de Marilene à enfermeira da equipe, com o que observou na visita.",
-        "Você segue acompanhando a família e o vínculo comunitário."
-      ],
-      "aprendizados": [
-        "A ACS identifica sinais de sofrimento no território e na visita domiciliar.",
-        "A ACS articula e não decide sozinha: o encaminhamento interno qualificado é para a enfermagem.",
-        "Diante de risco grave, a ACS aciona ajuda imediatamente."
-      ],
-      "continuar": { "rotulo": "Continuar o caso como enfermeira", "perfil": "enfermeira", "no": "enf_inicio" },
-      "fontes": ["fluxo_sts2", "matriz_sts2"]
-    },
-
-    "fim_tec_referenciado": {
-      "tipo": "final",
-      "etapa": 4,
-      "titulo": "Caso referenciado à enfermeira",
-      "desfecho": [
-        "Marilene vai conversar com a enfermeira ainda hoje, e você contou o que percebeu."
-      ],
-      "aprendizados": [
-        "A técnica de enfermagem faz a primeira escuta na demanda espontânea e reconhece sinais no primeiro contato.",
-        "O caso segue para a enfermeira, que acolhe e estratifica.",
-        "Diante de risco grave, a técnica aciona ajuda imediatamente."
-      ],
-      "continuar": { "rotulo": "Continuar o caso como enfermeira", "perfil": "enfermeira", "no": "enf_inicio" },
-      "fontes": ["fluxo_sts2", "matriz_sts2"]
-    },
-
     "fim_tec_perdido": {
       "tipo": "final",
       "etapa": 1,
@@ -1814,38 +1992,59 @@
         "Retornos frequentes à unidade podem ser porta de entrada do sofrimento.",
         "Uma pergunta aberta, num lugar reservado, abre espaço para a primeira escuta."
       ],
-      "fontes": ["matriz_sts2", "fluxo_sts2"]
-    },
-
-    "fim_medica": {
-      "tipo": "final",
-      "etapa": 5,
-      "titulo": "Retaguarda clínica feita",
-      "desfecho": [
-        "Você avaliou Marilene, conduziu a decisão sobre medicação com ela e devolveu o caso à enfermagem.",
-        "Ao fim do ciclo de acompanhamento, o PHQ-9 caiu de 17 para 8 e a escala de humor subiu de 6 para 8."
-      ],
-      "aprendizados": [
-        "A médica é retaguarda clínica: avaliação de risco, manejo de psicofármaco e interface com o matriciamento.",
-        "Medicação é complementar às abordagens psicossociais, com plano de reavaliação e desmame.",
-        "O acompanhamento estruturado fica com a enfermagem."
-      ],
-      "fontes": ["fluxo_sts2", "matriz_sts2", "caso_marilene"]
+      "fontes": [
+        "fluxo_sts2"
+      ]
     }
   },
-
   "referencias": {
-    "linha_cuidado": { "titulo": "Linha de cuidado SM na APS", "url": "https://app.notion.com/p/40530e72f9d280b0bdc9e7dd81206865" },
-    "fluxo_sts2": { "titulo": "2026 | STS2 | Fluxo de cuidado", "url": "https://app.notion.com/p/3a330e72f9d28096b083e29b19933c4d" },
-    "matriz_sts2": { "titulo": "2026 | STS2 | Matriz de competências por categoria", "url": "https://app.notion.com/p/39f30e72f9d280d69d9cd4b8e00630e0" },
-    "aip1_depressao": { "titulo": "AIP 1 | Depressão (guia de acolhimento único)", "url": "https://app.notion.com/p/39f30e72f9d280ed8e25d91fbc3af9f2" },
-    "roteiro_sessao_unica": { "titulo": "Roteiro de atendimento AIP sessão única", "url": "https://app.notion.com/p/2a830e72f9d28039b116e1c924280ab2" },
-    "aip_4_encontros": { "titulo": "Adaptação AIP 4 encontros", "url": "https://app.notion.com/p/2a830e72f9d2801580a3d9e28e6507f2" },
-    "roteiros_categoria": { "titulo": "Roteiros metodológicos por categoria", "url": "https://app.notion.com/p/39230e72f9d280d39c26c17367e195d3" },
-    "escala_supervisao": { "titulo": "Critérios e calibragem da avaliação em supervisão (escala 1 a 4)", "url": "https://app.notion.com/p/10e30e72f9d28068994df99a44f4641e" },
-    "exercicios_marilene": { "titulo": "Exercícios práticos com o caso Marilene", "url": "https://app.notion.com/p/26a30e72f9d28089b6f4cb9c89c386c0" },
-    "sintese_sts2": { "titulo": "Síntese de experiência · Santos, turma 2", "url": "https://app.notion.com/p/3e930e72f9d28057bed0d031c78f6374" },
-    "caso_marilene": { "titulo": "Caso Marilene (descrição geral)", "url": "https://docs.google.com/document/d/1OAABeoqrYKZylUCp-rTHJmUJ-gWxui6_JCjQ_ZngL5c/edit" },
-    "dramatizacao": { "titulo": "Roteiros de dramatização · Caso Marilene", "url": "https://docs.google.com/document/d/1Ua-sgjDYgwHwfC60V8OJN1YG7HK6lbwO3fULvMgboW0/edit" }
+    "linha_cuidado": {
+      "titulo": "Linha de cuidado SM na APS",
+      "url": "https://app.notion.com/p/40530e72f9d280b0bdc9e7dd81206865"
+    },
+    "fluxo_sts2": {
+      "titulo": "2026 | STS2 | Fluxo de cuidado",
+      "url": "https://app.notion.com/p/3a330e72f9d28096b083e29b19933c4d"
+    },
+    "aip1_depressao": {
+      "titulo": "AIP 1 | Depressão (guia de acolhimento único)",
+      "url": "https://app.notion.com/p/39f30e72f9d280ed8e25d91fbc3af9f2"
+    },
+    "roteiro_sessao_unica": {
+      "titulo": "Roteiro de atendimento AIP sessão única",
+      "url": "https://app.notion.com/p/2a830e72f9d28039b116e1c924280ab2"
+    },
+    "aip_4_encontros": {
+      "titulo": "Adaptação AIP 4 encontros",
+      "url": "https://app.notion.com/p/2a830e72f9d2801580a3d9e28e6507f2"
+    },
+    "roteiros_categoria": {
+      "titulo": "Roteiros metodológicos por categoria",
+      "url": "https://app.notion.com/p/39230e72f9d280d39c26c17367e195d3"
+    },
+    "escala_supervisao": {
+      "titulo": "Critérios e calibragem da avaliação em supervisão (escala 1 a 4)",
+      "url": "https://app.notion.com/p/10e30e72f9d28068994df99a44f4641e"
+    },
+    "exercicios_marilene": {
+      "titulo": "Exercícios práticos com o caso Marilene",
+      "url": "https://app.notion.com/p/26a30e72f9d28089b6f4cb9c89c386c0"
+    },
+    "sintese_sts2": {
+      "titulo": "Síntese de experiência · Santos, turma 2",
+      "url": "https://app.notion.com/p/3e930e72f9d28057bed0d031c78f6374"
+    },
+    "caso_marilene": {
+      "titulo": "Caso Marilene (descrição geral)",
+      "url": "https://docs.google.com/document/d/1OAABeoqrYKZylUCp-rTHJmUJ-gWxui6_JCjQ_ZngL5c/edit"
+    },
+    "dramatizacao": {
+      "titulo": "Roteiros de dramatização · Caso Marilene",
+      "url": "https://docs.google.com/document/d/1Ua-sgjDYgwHwfC60V8OJN1YG7HK6lbwO3fULvMgboW0/edit"
+    },
+    "definicao_equipe": {
+      "titulo": "Definição da coordenação do programa (nov. 2026): todas as categorias aplicam PHQ-9 e Columbia e fazem o acolhimento único; mais de um acolhimento vai para o teleatendimento de saúde mental",
+      "url": ""
+    }
   }
 }
