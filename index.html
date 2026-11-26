@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#F0F2F5">
+<title>Simulador SM na APS</title>
+<link rel="stylesheet" href="css/app.css">
+<script type="module" src="js/ui.js"></script>
+</head>
+<body>
+<div class="app" id="app">
+
+  <!-- trilho de ícones -->
+  <nav class="rail" aria-label="Navegação">
+    <button class="rb ativo" aria-label="Conversas" title="Conversas"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><span class="rbadge" id="naoLidas" hidden></span></button>
+    <button class="rb" id="railFicha" aria-label="Dados do caso" title="Dados do caso"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></button>
+    <span class="rgrow"></span>
+    <button class="rb" id="railTema" aria-label="Alternar tema claro ou escuro" title="Tema"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></button>
+  </nav>
+
+  <!-- lista de conversas -->
+  <section class="lista" id="lista" aria-label="Conversas">
+    <header class="lhead">
+      <h1>Simulador SM na APS</h1>
+      <button class="ib" id="menuLista" aria-label="Sobre o simulador" title="Sobre"><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="19" r="1.6"/></svg></button>
+    </header>
+    <div class="busca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="buscar" type="search" placeholder="Pesquisar caso ou categoria" autocomplete="off">
+    </div>
+    <div class="filtros" role="tablist" aria-label="Filtrar conversas">
+      <button class="filtro on" data-f="tudo" role="tab" aria-selected="true">Tudo</button>
+      <button class="filtro" data-f="naolidas" role="tab" aria-selected="false">Não lidas <span class="fc" id="fNaoLidas"></span></button>
+    </div>
+    <div class="aviso-lista" id="avisoLista">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4v5c0 4.5-3.3 8.3-8 9-4.7-.7-8-4.5-8-9V7z"/><path d="M12 8v5M12 16v.5"/></svg>
+      <div><b>Ambiente de formação</b><span>Situações fictícias, com conteúdo em rascunho para validação da equipe clínica. Não use como apoio à decisão em atendimentos reais.</span></div>
+    </div>
+    <ul class="conversas" id="conversas"></ul>
+  </section>
+
+  <!-- conversa -->
+  <main class="conversa" id="conversa">
+    <div class="vazia" id="vazia">
+      <div class="vz-ilus" aria-hidden="true">
+        <svg viewBox="0 0 120 90"><rect x="10" y="12" width="70" height="44" rx="10"/><path d="M24 56l-6 14 18-14"/><rect x="44" y="34" width="66" height="40" rx="10"/><path d="M96 74l6 12-16-12"/><path d="M24 28h40M24 38h26M58 50h38M58 60h24"/></svg>
+      </div>
+      <h2>Escolha uma conversa</h2>
+      <p>Na conversa com a paciente, você conduz o atendimento. Na conversa com o Tutor digital, você recebe a devolutiva de cada escolha.</p>
+    </div>
+    <div class="chat" id="chat" hidden>
+      <header class="chead">
+        <button class="ib voltar" id="voltar" aria-label="Voltar para conversas"><svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+        <button class="contato-btn" id="abrirDados" aria-label="Ver dados do caso">
+          <span id="chAvatar"></span>
+          <span class="chtxt"><b id="chNome"></b><span id="chSub"></span></span>
+        </button>
+        <button class="ib" id="btnFicha" aria-label="O que você já sabe" title="O que você já sabe"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg><span class="ibadge" id="nFicha" hidden></span></button>
+        <button class="ib" id="btnReiniciar" aria-label="Reiniciar esta conversa" title="Reiniciar"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.4-5.7M4 4v4.5h4.5"/></svg></button>
+      </header>
+      <div class="etapas" id="etapas"></div>
+      <div class="logs" id="logs"></div>
+      <div class="respostas" id="respostas"></div>
+      <footer class="entrada">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M8.5 14.5c1 1.3 2.1 2 3.5 2s2.5-.7 3.5-2"/><circle cx="9.3" cy="10" r=".9"/><circle cx="14.7" cy="10" r=".9"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 7.5l-7 7a2 2 0 0 0 2.8 2.8l7.4-7.4a4 4 0 0 0-5.7-5.7L6.4 11.8a6 6 0 0 0 8.5 8.5l5.6-5.6"/></svg>
+        <div class="campo" id="campo">Escolha uma resposta acima</div>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M6 11a6 6 0 0 0 12 0M12 17v4"/></svg>
+      </footer>
+    </div>
+  </main>
+
+  <!-- dados do caso (painel lateral, como "dados do contato") -->
+  <aside class="dados" id="dados" hidden aria-label="Dados do caso">
+    <header class="dhead">
+      <button class="ib" id="fecharDados" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+      <h2>Dados do caso</h2>
+    </header>
+    <div class="dcorpo">
+      <div class="dperfil" id="dPerfil"></div>
+      <div class="dabas" role="tablist">
+        <button class="daba" data-a="ficha" role="tab" aria-selected="true">O que você sabe</button>
+        <button class="daba" data-a="decisoes" role="tab" aria-selected="false">Decisões</button>
+        <button class="daba" data-a="refs" role="tab" aria-selected="false">Referências</button>
+      </div>
+      <div class="dconteudo" id="dConteudo"></div>
+      <label class="drev"><input type="checkbox" id="modoRev"><span><b>Modo revisão</b>Para a equipe clínica: mostra ids dos nós, destinos das opções, status e a checagem do caso.</span></label>
+      <div id="dValidacao"></div>
+    </div>
+  </aside>
+
+  <button class="toast" id="toast" hidden></button>
+
+  <div class="modal" id="sobre" hidden role="dialog" aria-modal="true" aria-labelledby="sobreTit">
+    <div class="mcard">
+      <h2 id="sobreTit">Sobre o simulador</h2>
+      <p>Protótipo de jogo para a trilha de formação em saúde mental na APS (PROAPS). Os casos são fictícios e o conteúdo clínico está em rascunho, aguardando validação por especialistas.</p>
+      <p>Em cada conversa você conduz o atendimento escolhendo perguntas, instrumentos e condutas. Depois de cada escolha, a tutoria explica o que ela mostra, o que considerar e outro caminho possível.</p>
+      <p>Não use como ferramenta de diagnóstico ou de apoio à decisão em atendimentos reais.</p>
+      <button class="mbtn" id="fecharSobre">Entendi</button>
+    </div>
+  </div>
+</div>
+</body>
+</html>

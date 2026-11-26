@@ -1,0 +1,9 @@
+# Site estático: não há build. O Netlify publica a raiz do repositório.
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/casos/*"
+  [headers.values]
+    Cache-Control = "no-cache"

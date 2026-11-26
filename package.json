@@ -1,0 +1,9 @@
+{
+  "name": "simulador-sm-aps",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx --yes serve -l 8080 .",
+    "validar": "node ferramentas/validar-caso.mjs"
+  }
+}
