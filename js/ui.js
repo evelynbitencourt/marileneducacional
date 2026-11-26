@@ -228,7 +228,7 @@ async function eventos(lista, g) {
     else if (ev.tipo === 'sistema') { await espera(300); sistema(P, ev.texto, ev.provisorio ? 'provisório' : ''); }
     else if (ev.tipo === 'paciente') { if (!await falaPaciente(ev.texto, ev.placeholder, g)) return false; }
     else if (ev.tipo === 'info') { P.ultimoQuem = null; poe(P, `<div class="info"><h4>${esc(ev.titulo)}</h4><ul>${ev.itens.map(i => `<li class="${i.alerta ? 'al' : ''}">${esc(i.texto)}</li>`).join('')}</ul></div>`); }
-    else if (ev.tipo === 'eu') { passa(1 + (relogio % 3)); balao(P, 'eu', ev.fala ? `<span class="txt">${esc(ev.texto)}</span>` : `<span class="txt"><span class="rot">Ação</span>${esc(ev.texto)}</span>`, ev.texto, ev.fala ? '' : 'acao'); }
+    else if (ev.tipo === 'eu') { passa(1 + (relogio % 3)); P.ultimoEu = balao(P, 'eu', ev.fala ? `<span class="txt">${esc(ev.texto)}</span>` : `<span class="txt"><span class="rot">Ação</span>${esc(ev.texto)}</span>`, ev.texto, ev.fala ? '' : 'acao'); }
     else if (ev.tipo === 'revelou') { cabecalho(); dados(); }
   }
   return true;
@@ -253,13 +253,32 @@ async function escolher(o) {
   const resto = r.eventos.filter(e => e.tipo !== 'devolutiva');
   const decisao = resto[0];
   if (!await eventos(resto, g)) return;
-  if (dev) devolutiva(dev, decisao, g); // chega no tutor em paralelo
-  await espera(dev ? 900 : 200);
+  if (dev && !await devolutiva(dev, decisao, g, conv.paciente.ultimoEu)) return;
+  await espera(dev ? 700 : 200);
   if (g !== ger) return;
   rodar(jogo.entrar(r.proximo), g);
 }
 
-async function devolutiva(f, decisao, g) {
+const ICO_TOM = {
+  adequada: '<path d="M6 12.5l4 4 8-9"/>',
+  parcial: '<path d="M12 6.5v7M12 17.3v.2"/>',
+  rever: '<path d="M6.5 12a5.5 5.5 0 1 0 1.7-4M6.5 5v3.5H10"/>',
+  neutra: '<circle cx="12" cy="12" r="2.5"/>'
+};
+const icoTom = t => `<svg viewBox="0 0 24 24">${ICO_TOM[t] || ICO_TOM.neutra}</svg>`;
+let nDev = 0;
+
+// Abre o Tutor digital já na devolutiva certa, com destaque.
+function irParaDevolutiva(id) {
+  abrir('tutor');
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.scrollIntoView({ block: 'center', behavior: reduz ? 'auto' : 'smooth' });
+  el.classList.remove('destaque'); void el.offsetWidth; el.classList.add('destaque');
+}
+
+async function devolutiva(f, decisao, g, elEu) {
+  const id = `dv-${++nDev}`;
   const html = `<div class="dv">
     <div class="cita t-${esc(f.tom)}"><b>Você · ${esc(caso.paciente.nome)}</b><span>${esc(decisao.texto)}</span></div>
     <div class="tom t-${esc(f.tom)}"><i></i>${esc(TOM[f.tom] || '')}</div>
@@ -268,9 +287,28 @@ async function devolutiva(f, decisao, g) {
     ${f.alternativa ? `<p><span class="k">Outra possibilidade: </span>${esc(f.alternativa)}</p>` : ''}
     ${f.placeholder ? `<p class="pend">Pendente de validação. ${esc(f.placeholder.replace(/^\[|\]$/g, ''))}</p>` : ''}
     ${fontes(f.fontes)}</div>`;
-  if (!await falaTutor(html, `${TOM[f.tom]}: ${f.titulo}`, g, 900)) return;
-  toast('Tutor digital', `${TOM[f.tom]}: ${f.titulo}`);
+  if (!await falaTutor(html, `${TOM[f.tom]}: ${f.titulo}`, g, 900)) return false;
+  conv.tutor.log.lastElementChild.id = id;
+
+  // 1) reação colorida na própria mensagem de quem escolheu, como uma reação no WhatsApp
+  if (elEu) {
+    elEu.classList.add('com-reacao');
+    elEu.insertAdjacentHTML('beforeend', `<button class="reacao r-${esc(f.tom)}" aria-label="Devolutiva do Tutor: ${esc(TOM[f.tom])}" title="${esc(TOM[f.tom])}">${icoTom(f.tom)}</button>`);
+    elEu.querySelector('.reacao').onclick = () => irParaDevolutiva(id);
+  }
+  // 2) aviso clicável na conversa com a paciente, logo depois da resposta dela
+  const P = conv.paciente; P.ultimoQuem = null;
+  const primeira = nDev === 1;
+  const nota = poe(P, `<button class="nota-tutor n-${esc(f.tom)}">
+      ${avTutor(34)}
+      <span class="nt-txt"><span class="nt-de">Tutor digital comentou sua escolha</span>
+        <b class="t-${esc(f.tom)}"><span class="nt-ico">${icoTom(f.tom)}</span>${esc(TOM[f.tom])}</b>
+        <span class="nt-tit">${esc(f.titulo)}</span>
+        ${primeira ? '<span class="nt-dica">Todas as devolutivas ficam guardadas na conversa com o Tutor digital.</span>' : ''}</span>
+      <span class="nt-ver">Ler</span></button>`);
+  nota.onclick = () => irParaDevolutiva(id);
   dados();
+  return true;
 }
 
 async function fim(g) {

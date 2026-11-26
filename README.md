@@ -5,7 +5,11 @@ Protótipo de jogo de simulação clínica para a trilha de formação do PROAPS
 - **Paciente simulada** (Marilene): é onde o atendimento acontece. As alternativas aparecem como respostas rápidas no lugar do teclado.
 - **Tutor digital**: dá as boas-vindas e pede a categoria profissional. Depois manda a devolutiva de cada escolha, citando a decisão tomada, e no fim envia a síntese do caso.
 
-Quando chega uma devolutiva, aparece uma notificação e o contador de não lidas do Tutor digital sobe.
+Quando o Tutor responde a uma escolha, três coisas acontecem na conversa com a paciente:
+
+- a mensagem enviada ganha uma reação colorida (✓ adequado, ! dá para avançar, ↺ vale rever);
+- aparece um aviso do Tutor com o resumo da devolutiva e o botão **Ler**, que abre a devolutiva completa em destaque;
+- o contador de não lidas do Tutor digital sobe.
 
 > Situações fictícias. O conteúdo clínico está em **rascunho para validação** da equipe clínica. Não usar como apoio à decisão em atendimentos reais.
 
